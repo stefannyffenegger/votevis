@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { langPaths, type Locale } from '../../i18n/utils';
+import { useTranslations } from '../../i18n/ui';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Locale;
+const t = useTranslations(lang);
+
+const content: Record<Locale, { title: string; sections: { heading: string; text: string }[] }> = {
+  de: {
+    title: 'Über VoteVis',
+    sections: [
+      { heading: 'Was ist das?', text: 'VoteVis zeigt, was sich bei einer Annahme einer Vorlage ändern würde: bisheriges und neues Recht nebeneinander, Zahlen vorher und nachher und die Vorgeschichte. Offizielle Resultate finden Sie bei VoteInfo und beim Bundesamt für Statistik.' },
+      { heading: 'Neutralität', text: 'Wir geben keine Abstimmungsempfehlung. Argumente dafür und dagegen erhalten gleich viel Platz.' },
+      { heading: 'Quellen', text: 'Zahlen sind mit einer Quelle versehen, die unten auf jeder Seite verlinkt ist. Die Texte werden von Hand erstellt und können Fehler enthalten. Massgebend sind die amtlichen Unterlagen.' },
+    ],
+  },
+  fr: {
+    title: 'À propos de VoteVis',
+    sections: [
+      { heading: 'De quoi s’agit-il ?', text: 'VoteVis montre ce qui changerait si un objet était accepté : le droit actuel et le nouveau côte à côte, des chiffres avant et après, et l’historique. Les résultats officiels se trouvent sur VoteInfo et auprès de l’Office fédéral de la statistique.' },
+      { heading: 'Neutralité', text: 'Nous ne donnons aucune recommandation de vote. Les arguments pour et contre occupent la même place.' },
+      { heading: 'Sources', text: 'Les chiffres sont accompagnés d’une source, liée en bas de chaque page. Les textes sont rédigés à la main et peuvent contenir des erreurs. Les documents officiels font foi.' },
+    ],
+  },
+  it: {
+    title: 'Informazioni su VoteVis',
+    sections: [
+      { heading: 'Di che cosa si tratta?', text: 'VoteVis mostra che cosa cambierebbe se un oggetto venisse accettato: il diritto attuale e quello nuovo uno accanto all’altro, le cifre prima e dopo e i precedenti. I risultati ufficiali si trovano su VoteInfo e presso l’Ufficio federale di statistica.' },
+      { heading: 'Neutralità', text: 'Non diamo raccomandazioni di voto. Gli argomenti a favore e contro ricevono lo stesso spazio.' },
+      { heading: 'Fonti', text: 'Le cifre sono accompagnate da una fonte, collegata in fondo a ogni pagina. I testi sono scritti a mano e possono contenere errori. Fanno fede i documenti ufficiali.' },
+    ],
+  },
+};
+const page = content[lang];
+---
+<BaseLayout lang={lang} path="about/" title={t('navAbout')}>
+  <h1>{page.title}</h1>
+  {page.sections.map((s) => (<><h2>{s.heading}</h2><p>{s.text}</p></>))}
+</BaseLayout>

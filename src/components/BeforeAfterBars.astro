@@ -1,0 +1,78 @@
+---
+import { scaleLinear } from 'd3-scale';
+import { max } from 'd3-array';
+import ChartTable from './ChartTable.astro';
+import Cite from './Cite.astro';
+import { barPath } from '../lib/chart';
+import type { Vote } from '../lib/votes';
+import { useTranslations } from '../i18n/ui';
+import { formatNumber, type Locale } from '../i18n/utils';
+
+interface Props {
+  chart: Vote['data']['beforeAfter'][number];
+  sources: Vote['data']['sources'];
+  lang: Locale;
+  /**
+   * false: two bars per item (before above after).
+   * true: one bar per item, switchable by BeforeAfterSlider, with a marker at the "before" value.
+   */
+  switchable?: boolean;
+}
+const { chart, sources, lang, switchable = false } = Astro.props;
+const t = useTranslations(lang);
+
+const WIDTH = 640;
+const LABEL = 34;
+const BAR = 22;
+const GAP = 2;
+const SPACING = 18;
+const VALUE_SPACE = 150;
+const bars = switchable ? BAR : 2 * BAR + GAP;
+const itemHeight = LABEL + bars + SPACING;
+const height = chart.items.length * itemHeight;
+
+const x = scaleLinear().domain([0, max(chart.items.flatMap((i) => [i.before, i.after]))!]).range([0, WIDTH - VALUE_SPACE]);
+const fmt = (v: number) => formatNumber(v, lang, { maximumFractionDigits: 2 });
+const value = (v: number) => (chart.unit === '%' ? `${fmt(v)} %` : fmt(v));
+const titleId = `ba-${chart.id}`;
+---
+<figure>
+  <figcaption>
+    <h3 id={titleId}>{chart.title[lang]} <span class="unit">({chart.unit})</span><Cite id={chart.source} sources={sources} lang={lang} /></h3>
+    <ul class="legend">
+      <li><span class="swatch before"></span>{t('before')}</li>
+      <li><span class="swatch after"></span>{t('after')}</li>
+    </ul>
+  </figcaption>
+  <svg viewBox={`0 0 ${WIDTH} ${height}`} role="img" aria-labelledby={titleId}>
+    {chart.items.map((item, i) => {
+      const top = i * itemHeight;
+      const y = top + LABEL;
+      const rows = [
+        { state: 'before', v: item.before, y },
+        { state: 'after', v: item.after, y: switchable ? y : y + BAR + GAP },
+      ];
+      return (
+        <g>
+          <text class="label" x="0" y={top + LABEL - 10}>{item.label[lang]}</text>
+          {rows.map((row) => (
+            <g class={`state-${row.state}`}>
+              <path class={`bar ${row.state}`} d={barPath(0, row.y, x(row.v), BAR)}>
+                <title>{`${item.label[lang]}, ${row.state === 'before' ? t('before') : t('after')}: ${value(row.v)}`}</title>
+              </path>
+              <text class="value" x={x(row.v) + 10} y={row.y + BAR / 2} dominant-baseline="central">{value(row.v)}</text>
+            </g>
+          ))}
+          {switchable && <line class="marker" x1={x(item.before)} x2={x(item.before)} y1={y - 4} y2={y + BAR + 4} />}
+        </g>
+      );
+    })}
+    <line class="axis" x1="0.5" x2="0.5" y1="0" y2={height} />
+  </svg>
+  <ChartTable
+    lang={lang}
+    caption={chart.title[lang]}
+    head={['', t('before'), t('after')]}
+    rows={chart.items.map((i) => [i.label[lang], value(i.before), value(i.after)])}
+  />
+</figure>

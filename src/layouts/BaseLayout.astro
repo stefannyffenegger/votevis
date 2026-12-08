@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import LangSwitcher from '../components/LangSwitcher.astro';
+import { locales, localizedPath, url, type Locale } from '../i18n/utils';
+import { useTranslations } from '../i18n/ui';
+
+interface Props {
+  lang: Locale;
+  /** Path below the locale, e.g. '' or 'about/'. Used by the language switcher and hreflang links. */
+  path?: string;
+  title?: string;
+  description?: string;
+}
+const { lang, path = '', title, description } = Astro.props;
+const t = useTranslations(lang);
+const pageTitle = title ? `${title} · ${t('siteName')}` : t('siteName');
+const abs = (p: string) => new URL(p, Astro.site).href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description ?? t('tagline')} />
+    <link rel="icon" type="image/svg+xml" href={url('favicon.svg')} />
+    <link rel="canonical" href={abs(localizedPath(lang, path))} />
+    {locales.map((l) => <link rel="alternate" hreflang={l} href={abs(localizedPath(l, path))} />)}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t('skipToContent')}</a>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href={localizedPath(lang)}>{t('siteName')}</a>
+        <nav class="site-nav">
+          <a href={localizedPath(lang)}>{t('navHome')}</a>
+          <a href={localizedPath(lang, 'about/')}>{t('navAbout')}</a>
+        </nav>
+        <LangSwitcher lang={lang} path={path} />
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{t('footerNeutral')}</p>
+        <p><a href="https://github.com/stefannyffenegger/votevis">{t('footerCode')}</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

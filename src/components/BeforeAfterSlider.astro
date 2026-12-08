@@ -1,0 +1,50 @@
+---
+/**
+ * Wraps a `switchable` chart and crossfades between its two states.
+ * Without JavaScript the controls stay hidden and the "after" state is shown.
+ */
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
+
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<before-after>
+  <div class="controls" hidden>
+    <button type="button" aria-label={t('toggle')}>⇄</button>
+    <span aria-hidden="true">{t('before')}</span>
+    <input type="range" min="0" max="100" step="1" value="100" aria-label={t('toggle')} data-before={t('before')} data-after={t('after')} />
+    <span aria-hidden="true">{t('after')}</span>
+  </div>
+  <slot />
+</before-after>
+
+<script>
+  class BeforeAfter extends HTMLElement {
+    connectedCallback() {
+      const controls = this.querySelector<HTMLElement>('.controls')!;
+      const range = controls.querySelector('input')!;
+      const set = (percent: number) => {
+        range.value = String(percent);
+        const isAfter = percent >= 50;
+        range.setAttribute('aria-valuetext', (isAfter ? range.dataset.after : range.dataset.before)!);
+        this.style.setProperty('--mix', String(percent / 100));
+        this.dataset.state = isAfter ? 'after' : 'before';
+      };
+      range.addEventListener('input', () => set(Number(range.value)));
+      controls.querySelector('button')!.addEventListener('click', () => set(Number(range.value) >= 50 ? 0 : 100));
+      controls.hidden = false;
+      set(100);
+    }
+  }
+  customElements.define('before-after', BeforeAfter);
+</script>
+
+<style>
+  before-after { display: block; }
+  .controls { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; font-size: 0.9rem; }
+  .controls[hidden] { display: none; }
+  input { width: 9rem; accent-color: var(--c-after); }
+  button { font: inherit; min-width: 2.5rem; min-height: 2.25rem; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+</style>

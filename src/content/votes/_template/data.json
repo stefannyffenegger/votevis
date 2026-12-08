@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "type": "initiative",
+  "title": { "de": "TITEL", "fr": "TITRE", "it": "TITOLO" },
+  "shortTitle": { "de": "KURZTITEL", "fr": "TITRE COURT", "it": "TITOLO BREVE" },
+  "topic": "other",
+  "status": "upcoming",
+  "keyFacts": [
+    { "value": "0", "label": { "de": "…", "fr": "…", "it": "…" }, "source": "booklet" }
+  ],
+  "sideBySide": [
+    {
+      "aspect": { "de": "…", "fr": "…", "it": "…" },
+      "current": { "de": "…", "fr": "…", "it": "…" },
+      "proposal": { "de": "…", "fr": "…", "it": "…" },
+      "source": "booklet"
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "example",
+      "title": { "de": "…", "fr": "…", "it": "…" },
+      "unit": "CHF",
+      "items": [{ "label": { "de": "…", "fr": "…", "it": "…" }, "before": 0, "after": 0 }],
+      "source": "booklet"
+    }
+  ],
+  "impact": {
+    "columns": [{ "de": "Was ändert sich?", "fr": "Qu’est-ce qui change ?", "it": "Che cosa cambia?" }],
+    "rows": [{ "group": { "de": "…", "fr": "…", "it": "…" }, "cells": [{ "de": "…", "fr": "…", "it": "…" }] }],
+    "source": "booklet"
+  },
+  "trends": [
+    {
+      "id": "example",
+      "title": { "de": "…", "fr": "…", "it": "…" },
+      "unit": { "de": "…", "fr": "…", "it": "…" },
+      "series": [{ "year": 2000, "value": 0 }, { "year": 2020, "value": 0 }],
+      "source": "booklet"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2000-01-01",
+      "kind": "vote",
+      "title": { "de": "…", "fr": "…", "it": "…" },
+      "yesPercent": 50,
+      "accepted": false,
+      "source": "booklet"
+    }
+  ],
+  "sources": [
+    { "id": "booklet", "publisher": "Schweizerische Bundeskanzlei", "title": "Erläuterungen des Bundesrates", "url": "https://www.admin.ch/" }
+  ]
+}

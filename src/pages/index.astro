@@ -1,0 +1,14 @@
+---
+import { defaultLocale, localizedPath } from '../i18n/utils';
+const target = localizedPath(defaultLocale);
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <meta name="robots" content="noindex" />
+    <title>VoteVis</title>
+  </head>
+  <body><p><a href={target}>VoteVis</a></p></body>
+</html>

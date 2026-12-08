@@ -1,0 +1,95 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import KeyFacts from '../../../components/KeyFacts.astro';
+import SideBySide from '../../../components/SideBySide.astro';
+import BeforeAfterBars from '../../../components/BeforeAfterBars.astro';
+import BeforeAfterSlider from '../../../components/BeforeAfterSlider.astro';
+import TrendChart from '../../../components/TrendChart.astro';
+import ImpactTable from '../../../components/ImpactTable.astro';
+import Timeline from '../../../components/Timeline.astro';
+import Arguments from '../../../components/Arguments.astro';
+import Glossary from '../../../components/Glossary.astro';
+import Sources from '../../../components/Sources.astro';
+import Cite from '../../../components/Cite.astro';
+import { getVotes, type Vote } from '../../../lib/votes';
+import { formatDate, formatNumber, locales, type Locale } from '../../../i18n/utils';
+import { useTranslations } from '../../../i18n/ui';
+
+export async function getStaticPaths() {
+  const votes = await getVotes();
+  return locales.flatMap((lang) => votes.map((vote) => ({ params: { lang, slug: vote.slug }, props: { vote } })));
+}
+
+const lang = Astro.params.lang as Locale;
+const { vote } = Astro.props as { vote: Vote };
+const { data, slug } = vote;
+const entry = vote.text[lang];
+const { Content } = await render(entry);
+const t = useTranslations(lang);
+---
+<BaseLayout lang={lang} path={`abstimmungen/${slug}/`} title={data.shortTitle[lang]} description={entry.data.summary}>
+  <article>
+    <header>
+      <p class="muted">
+        <time datetime={data.date.toISOString().slice(0, 10)}>{formatDate(data.date, lang)}</time>
+        · <span class="badge">{t(`type_${data.type}`)}</span> <span class="badge">{t(`topic_${data.topic}`)}</span>
+      </p>
+      <h1>{data.shortTitle[lang]}</h1>
+      <p class="muted">{data.title[lang]}</p>
+      <p class="lead">{entry.data.summary}</p>
+      <div class="card">
+        <strong>{t('question')}</strong>
+        <p style="margin:0">{entry.data.question}</p>
+      </div>
+    </header>
+
+    {data.keyFacts.length > 0 && <KeyFacts vote={data} lang={lang} />}
+    {data.sideBySide.length > 0 && <SideBySide vote={data} lang={lang} />}
+    {data.beforeAfter.length > 0 && (
+      <section aria-labelledby="ba-h">
+        <h2 id="ba-h">{t('beforeAfter')}</h2>
+        {data.beforeAfter.map((chart, i) =>
+          i === 0 ? (
+            <BeforeAfterSlider lang={lang}>
+              <BeforeAfterBars chart={chart} sources={data.sources} lang={lang} switchable />
+            </BeforeAfterSlider>
+          ) : (
+            <BeforeAfterBars chart={chart} sources={data.sources} lang={lang} />
+          ),
+        )}
+      </section>
+    )}
+    {data.impact && <ImpactTable vote={data} lang={lang} />}
+
+    <section aria-labelledby="explain-h">
+      <h2 id="explain-h">{t('explanation')}</h2>
+      <Content />
+    </section>
+
+    {data.trends.length > 0 && (
+      <section aria-labelledby="trends-h">
+        <h2 id="trends-h">{t('trends')}</h2>
+        {data.trends.map((trend) => (
+          <TrendChart trend={trend} sources={data.sources} voteYear={data.date.getUTCFullYear()} lang={lang} />
+        ))}
+      </section>
+    )}
+    {data.timeline.length > 0 && <Timeline vote={data} lang={lang} />}
+    <Arguments pro={entry.data.pro} contra={entry.data.contra} lang={lang} />
+    {entry.data.glossary && <Glossary items={entry.data.glossary} lang={lang} />}
+    <Sources sources={data.sources} lang={lang} />
+
+    {data.status === 'past' && data.result && (
+      <p class="muted">
+        <strong>{t('result')}:</strong>
+        {data.result.accepted ? t('accepted') : t('rejected')},
+        {t('yesShare')} {formatNumber(data.result.yesPercent, lang)} %,
+        {data.result.cantonsYes} {t('cantonsYes')}<Cite id={data.result.source} sources={data.sources} lang={lang} />
+      </p>
+    )}
+  </article>
+</BaseLayout>
+<style>
+  .lead { font-size: 1.2rem; }
+</style>

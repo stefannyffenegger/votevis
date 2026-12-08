@@ -1,0 +1,35 @@
+---
+import Cite from './Cite.astro';
+import type { Vote } from '../lib/votes';
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
+
+interface Props { vote: Vote['data']; lang: Locale }
+const { vote, lang } = Astro.props;
+const t = useTranslations(lang);
+const past = vote.status === 'past';
+const current = past ? t('currentPast') : t('current');
+const proposal = past ? t('proposalPast') : t('proposal');
+---
+<section aria-labelledby="sbs-h">
+  <h2 id="sbs-h">{past ? t('sideBySidePast') : t('sideBySide')}</h2>
+  {/* explicit roles keep table semantics when the cells are stacked on small screens */}
+  <table class="stack" role="table">
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">{t('aspect')}</th>
+        <th role="columnheader" scope="col" class="is-current">{current}</th>
+        <th role="columnheader" scope="col" class="is-proposal">{proposal}</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      {vote.sideBySide.map((row) => (
+        <tr role="row">
+          <th role="rowheader" scope="row">{row.aspect[lang]}<Cite id={row.source} sources={vote.sources} lang={lang} /></th>
+          <td role="cell" class="is-current" data-label={current}>{row.current[lang]}</td>
+          <td role="cell" class="is-proposal" data-label={proposal}>{row.proposal[lang]}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</section>

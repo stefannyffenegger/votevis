@@ -1,0 +1,23 @@
+---
+import type { Vote } from '../lib/votes';
+import { useTranslations } from '../i18n/ui';
+import { formatDate, localizedPath, type Locale } from '../i18n/utils';
+
+interface Props { vote: Vote; lang: Locale }
+const { vote, lang } = Astro.props;
+const t = useTranslations(lang);
+const { data, slug, text } = vote;
+---
+<article class="card">
+  <p class="muted">
+    <time datetime={data.date.toISOString().slice(0, 10)}>{formatDate(data.date, lang)}</time>
+    · <span class="badge">{t(`type_${data.type}`)}</span> <span class="badge">{t(`topic_${data.topic}`)}</span>
+  </p>
+  <h3><a href={localizedPath(lang, `abstimmungen/${slug}/`)}>{data.shortTitle[lang]}</a></h3>
+  <p>{text[lang].data.summary}</p>
+</article>
+<style>
+  article + :global(article) { margin-top: 0.75rem; }
+  h3 { margin: 0; }
+  p { margin: 0.25rem 0; }
+</style>

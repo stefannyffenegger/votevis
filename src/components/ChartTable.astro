@@ -1,0 +1,27 @@
+---
+/** Table twin of a chart: every plotted value is readable without seeing the graphic. */
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
+
+interface Props { lang: Locale; caption: string; head: string[]; rows: string[][] }
+const { lang, caption, head, rows } = Astro.props;
+const t = useTranslations(lang);
+---
+<details>
+  <summary>{t('showTable')}</summary>
+  <div class="scroll">
+    <table>
+      <caption class="visually-hidden">{caption}</caption>
+      <thead><tr>{head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+      <tbody>
+        {rows.map(([first, ...rest]) => (<tr><th scope="row">{first}</th>{rest.map((c) => <td>{c}</td>)}</tr>))}
+      </tbody>
+    </table>
+  </div>
+</details>
+<style>
+  details { font-size: 0.9rem; margin-top: 0.5rem; }
+  summary { cursor: pointer; }
+  .scroll { overflow-x: auto; max-height: 20rem; }
+  td { font-variant-numeric: tabular-nums; }
+</style>

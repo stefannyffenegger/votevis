@@ -1,0 +1,690 @@
+{
+  "date": "2024-03-03",
+  "type": "initiative",
+  "title": {
+    "de": "Für ein besseres Leben im Alter (Initiative für eine 13. AHV-Rente)",
+    "fr": "Mieux vivre à la retraite (initiative pour une 13e rente AVS)",
+    "it": "Vivere meglio la pensione (Iniziativa per una 13esima mensilità AVS)"
+  },
+  "shortTitle": {
+    "de": "13. AHV-Rente",
+    "fr": "13e rente AVS",
+    "it": "13esima mensilità AVS"
+  },
+  "topic": "social",
+  "status": "past",
+  "result": {
+    "yesPercent": 58.25,
+    "cantonsYes": 15,
+    "accepted": true,
+    "source": "sv-665"
+  },
+  "keyFacts": [
+    {
+      "value": {
+        "de": "13",
+        "fr": "13",
+        "it": "13"
+      },
+      "label": {
+        "de": "Altersrenten pro Jahr statt 12",
+        "fr": "rentes de vieillesse par an au lieu de 12",
+        "it": "rendite di vecchiaia all’anno invece di 12"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "+8.3 %",
+        "fr": "+8,3 %",
+        "it": "+8.3%"
+      },
+      "label": {
+        "de": "höhere Altersrente pro Jahr",
+        "fr": "de rente de vieillesse en plus par an",
+        "it": "di rendita di vecchiaia in più all’anno"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "4.1 Mrd.",
+        "fr": "4,1 mia",
+        "it": "4.1 mia."
+      },
+      "label": {
+        "de": "Franken geschätzte Mehrkosten im ersten Jahr",
+        "fr": "de francs de coûts supplémentaires estimés la première année",
+        "it": "di franchi di costi supplementari stimati nel primo anno"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "5 Mrd.",
+        "fr": "5 mia",
+        "it": "5 mia."
+      },
+      "label": {
+        "de": "Franken geschätzte Mehrkosten fünf Jahre nach der Einführung",
+        "fr": "de francs de coûts estimés cinq ans après l’introduction",
+        "it": "di franchi di costi stimati cinque anni dopo l’introduzione"
+      },
+      "source": "booklet"
+    }
+  ],
+  "sideBySide": [
+    {
+      "aspect": {
+        "de": "Altersrenten pro Jahr",
+        "fr": "Rentes de vieillesse par an",
+        "it": "Rendite di vecchiaia all’anno"
+      },
+      "current": {
+        "de": "12 Monatsrenten",
+        "fr": "12 rentes mensuelles",
+        "it": "12 rendite mensili"
+      },
+      "proposal": {
+        "de": "12 Monatsrenten plus ein jährlicher Zuschlag in der Höhe einer Monatsrente",
+        "fr": "12 rentes mensuelles plus un supplément annuel équivalant à une rente mensuelle",
+        "it": "12 rendite mensili più un supplemento annuo pari a una rendita mensile"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Höchste Altersrente pro Jahr, Einzelperson",
+        "fr": "Rente de vieillesse maximale par an, personne seule",
+        "it": "Rendita di vecchiaia massima annua, persona sola"
+      },
+      "current": {
+        "de": "CHF 29’400",
+        "fr": "CHF 29’400",
+        "it": "CHF 29’400"
+      },
+      "proposal": {
+        "de": "CHF 31’850",
+        "fr": "CHF 31’850",
+        "it": "CHF 31’850"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Höchste Altersrenten pro Jahr, Ehepaar",
+        "fr": "Rentes maximales par an, couple marié",
+        "it": "Rendite massime annue, coppia sposata"
+      },
+      "current": {
+        "de": "CHF 44’100",
+        "fr": "CHF 44’100",
+        "it": "CHF 44’100"
+      },
+      "proposal": {
+        "de": "CHF 47’775",
+        "fr": "CHF 47’775",
+        "it": "CHF 47’775"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Ergänzungsleistungen (EL)",
+        "fr": "Prestations complémentaires (PC)",
+        "it": "Prestazioni complementari (PC)"
+      },
+      "current": {
+        "de": "Mehr Einkommen kann dazu führen, dass die EL gekürzt oder gestrichen werden.",
+        "fr": "Un revenu plus élevé peut entraîner une réduction ou une suppression des PC.",
+        "it": "Un reddito più alto può comportare la riduzione o la soppressione delle PC."
+      },
+      "proposal": {
+        "de": "Die 13. Rente führt weder zu einer Kürzung noch zum Verlust der EL.",
+        "fr": "La 13e rente n’entraîne ni réduction ni perte des PC.",
+        "it": "La 13esima rendita non comporta né la riduzione né la perdita delle PC."
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Hinterlassenen- und IV-Renten",
+        "fr": "Rentes de survivants et de l’AI",
+        "it": "Rendite per superstiti e AI"
+      },
+      "current": {
+        "de": "12 Mal pro Jahr",
+        "fr": "12 fois par an",
+        "it": "12 volte all’anno"
+      },
+      "proposal": {
+        "de": "Unverändert 12 Mal pro Jahr",
+        "fr": "Toujours 12 fois par an",
+        "it": "Sempre 12 volte all’anno"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Finanzierung",
+        "fr": "Financement",
+        "it": "Finanziamento"
+      },
+      "current": {
+        "de": "Vor allem Lohnbeiträge, Bundesbeitrag und Mehrwertsteuer",
+        "fr": "Principalement cotisations salariales, contribution de la Confédération et TVA",
+        "it": "Soprattutto contributi salariali, contributo della Confederazione e IVA"
+      },
+      "proposal": {
+        "de": "Die Initiative regelt die Finanzierung der Mehrkosten nicht. Das Parlament muss sie bestimmen.",
+        "fr": "L’initiative ne dit pas comment financer les coûts supplémentaires. Le Parlement doit le décider.",
+        "it": "L’iniziativa non stabilisce come finanziare i costi supplementari. Deve deciderlo il Parlamento."
+      },
+      "source": "booklet"
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "annual-pension",
+      "title": {
+        "de": "Altersrente pro Jahr (Stand 2024)",
+        "fr": "Rente de vieillesse par an (état 2024)",
+        "it": "Rendita di vecchiaia annua (stato 2024)"
+      },
+      "unit": "CHF",
+      "items": [
+        {
+          "label": {
+            "de": "Minimale Rente, Einzelperson",
+            "fr": "Rente minimale, personne seule",
+            "it": "Rendita minima, persona sola"
+          },
+          "before": 14700,
+          "after": 15925
+        },
+        {
+          "label": {
+            "de": "Maximale Rente, Einzelperson",
+            "fr": "Rente maximale, personne seule",
+            "it": "Rendita massima, persona sola"
+          },
+          "before": 29400,
+          "after": 31850
+        },
+        {
+          "label": {
+            "de": "Maximale Renten, Ehepaar",
+            "fr": "Rentes maximales, couple marié",
+            "it": "Rendite massime, coppia sposata"
+          },
+          "before": 44100,
+          "after": 47775
+        }
+      ],
+      "source": "booklet"
+    },
+    {
+      "id": "financing",
+      "title": {
+        "de": "Beispiele: Wie hoch müssten die Sätze sein, wenn nur eine Quelle die Mehrkosten deckt?",
+        "fr": "Exemples : quels taux faudrait-il si une seule source couvrait les coûts supplémentaires ?",
+        "it": "Esempi: quali aliquote servirebbero se una sola fonte coprisse i costi supplementari?"
+      },
+      "unit": "%",
+      "items": [
+        {
+          "label": {
+            "de": "Lohnbeiträge für die AHV",
+            "fr": "Cotisations salariales AVS",
+            "it": "Contributi salariali AVS"
+          },
+          "before": 8.7,
+          "after": 9.4
+        },
+        {
+          "label": {
+            "de": "Mehrwertsteuer (Normalsatz)",
+            "fr": "TVA (taux normal)",
+            "it": "IVA (aliquota normale)"
+          },
+          "before": 8.1,
+          "after": 9.1
+        }
+      ],
+      "source": "booklet"
+    }
+  ],
+  "impact": {
+    "columns": [
+      {
+        "de": "Was ändert sich?",
+        "fr": "Qu’est-ce qui change ?",
+        "it": "Che cosa cambia?"
+      }
+    ],
+    "source": "booklet",
+    "rows": [
+      {
+        "group": {
+          "de": "Bezügerinnen und Bezüger einer AHV-Altersrente",
+          "fr": "Bénéficiaires d’une rente de vieillesse AVS",
+          "it": "Beneficiari di una rendita di vecchiaia AVS"
+        },
+        "cells": [
+          {
+            "de": "Erhalten jedes Jahr einen Zuschlag in der Höhe einer Monatsrente.",
+            "fr": "Reçoivent chaque année un supplément équivalant à une rente mensuelle.",
+            "it": "Ricevono ogni anno un supplemento pari a una rendita mensile."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Altersrentner mit Ergänzungsleistungen",
+          "fr": "Retraités avec prestations complémentaires",
+          "it": "Pensionati con prestazioni complementari"
+        },
+        "cells": [
+          {
+            "de": "Erhalten den Zuschlag ebenfalls. Die Ergänzungsleistungen werden deswegen nicht gekürzt.",
+            "fr": "Reçoivent aussi le supplément. Leurs prestations complémentaires ne sont pas réduites pour autant.",
+            "it": "Ricevono anche loro il supplemento. Le prestazioni complementari non vengono ridotte per questo."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Witwen, Witwer, Waisen und IV-Rentner",
+          "fr": "Veuves, veufs, orphelins et rentiers AI",
+          "it": "Vedove, vedovi, orfani e beneficiari AI"
+        },
+        "cells": [
+          {
+            "de": "Keine Änderung: weiterhin 12 Renten pro Jahr.",
+            "fr": "Pas de changement : toujours 12 rentes par an.",
+            "it": "Nessun cambiamento: sempre 12 rendite all’anno."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Erwerbstätige, Arbeitgeber und Konsumenten",
+          "fr": "Actifs, employeurs et consommateurs",
+          "it": "Lavoratori, datori di lavoro e consumatori"
+        },
+        "cells": [
+          {
+            "de": "Offen. Je nach Finanzierung könnten Lohnabzüge oder Mehrwertsteuer steigen.",
+            "fr": "Ouvert. Selon le financement, les cotisations salariales ou la TVA pourraient augmenter.",
+            "it": "Aperto. A seconda del finanziamento potrebbero aumentare i contributi salariali o l’IVA."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Bundeskasse",
+          "fr": "Caisse fédérale",
+          "it": "Cassa federale"
+        },
+        "cells": [
+          {
+            "de": "Rund 800 Millionen Franken Mehrkosten bei der Einführung.",
+            "fr": "Environ 800 millions de francs de charges supplémentaires à l’introduction.",
+            "it": "Circa 800 milioni di franchi di oneri supplementari al momento dell’introduzione."
+          }
+        ]
+      }
+    ]
+  },
+  "trends": [
+    {
+      "id": "pensions",
+      "title": {
+        "de": "Immer mehr Altersrenten",
+        "fr": "Toujours plus de rentes de vieillesse",
+        "it": "Sempre più rendite di vecchiaia"
+      },
+      "unit": {
+        "de": "Mio. Renten",
+        "fr": "millions de rentes",
+        "it": "milioni di rendite"
+      },
+      "note": {
+        "de": "Altersrenten im Dezember, Wohnsitz in der Schweiz und im Ausland.",
+        "fr": "Rentes de vieillesse en décembre, en Suisse et à l’étranger.",
+        "it": "Rendite di vecchiaia in dicembre, in Svizzera e all’estero."
+      },
+      "series": [
+        {
+          "year": 1948,
+          "value": 0.217
+        },
+        {
+          "year": 1960,
+          "value": 0.686
+        },
+        {
+          "year": 1980,
+          "value": 1.03
+        },
+        {
+          "year": 1990,
+          "value": 1.225
+        },
+        {
+          "year": 2000,
+          "value": 1.516
+        },
+        {
+          "year": 2010,
+          "value": 1.981
+        },
+        {
+          "year": 2020,
+          "value": 2.439
+        },
+        {
+          "year": 2023,
+          "value": 2.546
+        },
+        {
+          "year": 2025,
+          "value": 2.635
+        }
+      ],
+      "source": "bsv-stats"
+    },
+    {
+      "id": "expenditure",
+      "title": {
+        "de": "AHV-Ausgaben mit und ohne 13. Rente",
+        "fr": "Dépenses de l’AVS avec et sans 13e rente",
+        "it": "Uscite dell’AVS con e senza 13esima"
+      },
+      "unit": {
+        "de": "Mrd. Franken",
+        "fr": "milliards de francs",
+        "it": "miliardi di franchi"
+      },
+      "note": {
+        "de": "Berechnung des BSV vom Januar 2024, zu Preisen von 2023. Auch Werte vor 2026 sind teilweise Schätzungen.",
+        "fr": "Calcul de l’OFAS de janvier 2024, aux prix de 2023. Les valeurs avant 2026 sont aussi en partie des estimations.",
+        "it": "Calcolo dell’UFAS di gennaio 2024, ai prezzi del 2023. Anche i valori prima del 2026 sono in parte stime."
+      },
+      "seriesLabel": {
+        "de": "Gleich in beiden Fällen",
+        "fr": "Identique dans les deux cas",
+        "it": "Uguale in entrambi i casi"
+      },
+      "series": [
+        {
+          "year": 2022,
+          "value": 47.807
+        },
+        {
+          "year": 2023,
+          "value": 49.935
+        },
+        {
+          "year": 2024,
+          "value": 50.17
+        },
+        {
+          "year": 2025,
+          "value": 52.406
+        }
+      ],
+      "projection": [
+        {
+          "year": 2026,
+          "value": 57.028
+        },
+        {
+          "year": 2027,
+          "value": 59.474
+        },
+        {
+          "year": 2028,
+          "value": 60.226
+        },
+        {
+          "year": 2029,
+          "value": 63.069
+        },
+        {
+          "year": 2030,
+          "value": 64.302
+        },
+        {
+          "year": 2031,
+          "value": 67.391
+        },
+        {
+          "year": 2032,
+          "value": 68.53
+        },
+        {
+          "year": 2033,
+          "value": 71.576
+        }
+      ],
+      "baseline": [
+        {
+          "year": 2026,
+          "value": 52.903
+        },
+        {
+          "year": 2027,
+          "value": 55.165
+        },
+        {
+          "year": 2028,
+          "value": 55.855
+        },
+        {
+          "year": 2029,
+          "value": 58.482
+        },
+        {
+          "year": 2030,
+          "value": 59.617
+        },
+        {
+          "year": 2031,
+          "value": 62.47
+        },
+        {
+          "year": 2032,
+          "value": 63.517
+        },
+        {
+          "year": 2033,
+          "value": 66.33
+        }
+      ],
+      "source": "bsv-finance"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1947-07-06",
+      "kind": "vote",
+      "title": {
+        "de": "Das Volk sagt Ja zum AHV-Gesetz",
+        "fr": "Le peuple accepte la loi sur l’AVS",
+        "it": "Il popolo approva la legge sull’AVS"
+      },
+      "yesPercent": 80.0,
+      "accepted": true,
+      "source": "sv-144"
+    },
+    {
+      "date": "1995-06-25",
+      "kind": "vote",
+      "title": {
+        "de": "10. AHV-Revision",
+        "fr": "10e révision de l’AVS",
+        "it": "10a revisione dell’AVS"
+      },
+      "yesPercent": 60.71,
+      "accepted": true,
+      "source": "sv-422"
+    },
+    {
+      "date": "2016-09-25",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative «AHVplus»",
+        "fr": "Initiative « AVSplus »",
+        "it": "Iniziativa «AVSplus»"
+      },
+      "yesPercent": 40.6,
+      "accepted": false,
+      "source": "sv-606"
+    },
+    {
+      "date": "2017-09-24",
+      "kind": "vote",
+      "title": {
+        "de": "Zusatzfinanzierung der AHV über die Mehrwertsteuer",
+        "fr": "Financement additionnel de l’AVS par la TVA",
+        "it": "Finanziamento supplementare dell’AVS mediante l’IVA"
+      },
+      "yesPercent": 49.95,
+      "accepted": false,
+      "source": "sv-614"
+    },
+    {
+      "date": "2019-05-19",
+      "kind": "vote",
+      "title": {
+        "de": "Steuerreform und AHV-Finanzierung (STAF)",
+        "fr": "Réforme fiscale et financement de l’AVS (RFFA)",
+        "it": "Riforma fiscale e finanziamento dell’AVS (RFFA)"
+      },
+      "yesPercent": 66.4,
+      "accepted": true,
+      "source": "bsv-finance"
+    },
+    {
+      "date": "2022-09-25",
+      "kind": "vote",
+      "title": {
+        "de": "Reform AHV 21",
+        "fr": "Réforme AVS 21",
+        "it": "Riforma AVS 21"
+      },
+      "yesPercent": 50.55,
+      "accepted": true,
+      "source": "sv-660"
+    },
+    {
+      "date": "2024-03-03",
+      "kind": "vote",
+      "title": {
+        "de": "Renteninitiative (höheres Rentenalter), gleicher Abstimmungstag",
+        "fr": "Initiative sur les rentes (âge de la retraite plus élevé), même jour",
+        "it": "Iniziativa sulle pensioni (età di pensionamento più alta), stesso giorno"
+      },
+      "yesPercent": 25.25,
+      "accepted": false,
+      "source": "sv-666"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "vote",
+      "title": {
+        "de": "Höhere Mehrwertsteuer zur Finanzierung der AHV (13. Rente)",
+        "fr": "Hausse de la TVA pour financer l’AVS (13e rente)",
+        "it": "Aumento dell’IVA per finanziare l’AVS (13esima)"
+      },
+      "yesPercent": 44.8,
+      "accepted": false,
+      "source": "sv-690"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "event",
+      "title": {
+        "de": "Die 13. AHV-Rente wird Anfang Dezember erstmals ausbezahlt",
+        "fr": "Premier versement de la 13e rente AVS début décembre",
+        "it": "Primo versamento della 13esima AVS a inizio dicembre"
+      },
+      "source": "bsv-impl"
+    }
+  ],
+  "sources": [
+    {
+      "id": "booklet",
+      "publisher": "Schweizerische Bundeskanzlei",
+      "title": "Erläuterungen des Bundesrates, Volksabstimmung vom 3. März 2024",
+      "url": "https://www.admin.ch/dam/de/sd-web/lGDB1DVdo16y/marzo_DE.pdf"
+    },
+    {
+      "id": "bsv-finance",
+      "publisher": "Bundesamt für Sozialversicherungen (BSV)",
+      "title": "Hintergrunddokument: Die finanziellen Auswirkungen der Initiative «Für ein besseres Leben im Alter», 9. Januar 2024",
+      "url": "https://www.bsv.admin.ch/dam/de/sd-web/kwDO4dJH02aJ/ahv13-higru-finanzen.pdf"
+    },
+    {
+      "id": "bsv-stats",
+      "publisher": "Bundesamt für Sozialversicherungen (BSV)",
+      "title": "AHV-Statistik: Anzahl Renten seit 1948 (Excel)",
+      "url": "https://www.bsv.admin.ch/dam/de/sd-web/kYfGwzgUUdyA/AHV_Bez_RentSum_RentDurch_D.xlsx"
+    },
+    {
+      "id": "bsv-impl",
+      "publisher": "Bundesamt für Sozialversicherungen (BSV)",
+      "title": "Umsetzung der 13. AHV-Rente",
+      "url": "https://www.bsv.admin.ch/de/umsetzung-13-ahv-rente"
+    },
+    {
+      "id": "sv-144",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 6. Juli 1947: AHV-Gesetz",
+      "url": "https://swissvotes.ch/vote/144.00"
+    },
+    {
+      "id": "sv-422",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 25. Juni 1995: 10. AHV-Revision",
+      "url": "https://swissvotes.ch/vote/422.00"
+    },
+    {
+      "id": "sv-606",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 25. September 2016: AHVplus",
+      "url": "https://swissvotes.ch/vote/606.00"
+    },
+    {
+      "id": "sv-614",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 24. September 2017: Zusatzfinanzierung der AHV",
+      "url": "https://swissvotes.ch/vote/614.00"
+    },
+    {
+      "id": "sv-660",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 25. September 2022: AHV 21",
+      "url": "https://swissvotes.ch/vote/660.00"
+    },
+    {
+      "id": "sv-665",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 3. März 2024: 13. AHV-Rente",
+      "url": "https://swissvotes.ch/vote/665.00"
+    },
+    {
+      "id": "sv-666",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 3. März 2024: Renteninitiative",
+      "url": "https://swissvotes.ch/vote/666.00"
+    },
+    {
+      "id": "sv-690",
+      "publisher": "Swissvotes",
+      "title": "Abstimmung vom 29. November 2026: Mehrwertsteuer zugunsten der AHV",
+      "url": "https://swissvotes.ch/vote/690.00"
+    }
+  ]
+}

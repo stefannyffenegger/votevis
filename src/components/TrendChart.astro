@@ -1,0 +1,105 @@
+---
+import { scaleLinear } from 'd3-scale';
+import { line } from 'd3-shape';
+import { extent, max, min } from 'd3-array';
+import ChartTable from './ChartTable.astro';
+import Cite from './Cite.astro';
+import type { Vote } from '../lib/votes';
+import { useTranslations } from '../i18n/ui';
+import { formatNumber, type Locale } from '../i18n/utils';
+
+interface Props {
+  trend: Vote['data']['trends'][number];
+  sources: Vote['data']['sources'];
+  voteYear: number;
+  lang: Locale;
+}
+const { trend, sources, voteYear, lang } = Astro.props;
+const t = useTranslations(lang);
+
+type P = { year: number; value: number };
+const WIDTH = 640;
+const HEIGHT = 380;
+const M = { top: 34, right: 66, bottom: 40, left: 52 };
+
+const last = trend.series[trend.series.length - 1]!;
+const all: P[] = [...trend.series, ...(trend.projection ?? []), ...(trend.baseline ?? [])];
+const [yearMin, yearMax] = extent(all, (p) => p.year) as [number, number];
+const vMin = min(all, (p) => p.value)!;
+const vMax = max(all, (p) => p.value)!;
+// Lines encode position, so the axis may start above zero when all values are far from it.
+const x = scaleLinear().domain([yearMin, yearMax]).range([M.left, WIDTH - M.right]);
+const y = scaleLinear().domain([vMin > vMax * 0.6 ? vMin * 0.9 : 0, vMax]).nice(5).range([HEIGHT - M.bottom, M.top]);
+const path = line<P>().x((p) => x(p.year)).y((p) => y(p.value));
+
+const seriesLabel = trend.seriesLabel?.[lang] ?? t('measured');
+const fmt = (v: number) => formatNumber(v, lang, { maximumFractionDigits: 1 });
+const years = x.ticks(5).filter(Number.isInteger);
+const scenarios = [
+  { key: 'baseline', label: t('baseline'), points: trend.baseline },
+  { key: 'projection', label: t('projected'), points: trend.projection },
+].filter((s): s is { key: string; label: string; points: P[] } => !!s.points?.length);
+
+const showVote = voteYear >= yearMin && voteYear <= yearMax;
+const voteX = showVote ? x(voteYear) : 0;
+const labelLeftOfMarker = voteX > WIDTH / 2;
+
+const allYears = [...new Set(all.map((p) => p.year))].sort((a, b) => a - b);
+const at = (points: P[] | undefined, year: number) => {
+  const p = points?.find((q) => q.year === year);
+  return p ? fmt(p.value) : '–';
+};
+const titleId = `trend-${trend.id}`;
+---
+<figure>
+  <figcaption>
+    <h3 id={titleId}>{trend.title[lang]} <span class="unit">({trend.unit[lang]})</span><Cite id={trend.source} sources={sources} lang={lang} /></h3>
+    {trend.note && <p class="note">{trend.note[lang]}</p>}
+    {scenarios.length > 0 && (
+      <ul class="legend">
+        <li><span class="key history"></span>{seriesLabel}</li>
+        {scenarios.map((s) => (<li><span class={`key ${s.key}`}></span>{s.label}</li>))}
+      </ul>
+    )}
+  </figcaption>
+  <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} role="img" aria-labelledby={titleId}>
+    {y.ticks(5).map((v) => (
+      <g>
+        <line class="grid" x1={M.left} x2={WIDTH - M.right} y1={y(v)} y2={y(v)} />
+        <text class="tick" x={M.left - 8} y={y(v)} text-anchor="end" dominant-baseline="central">{fmt(v)}</text>
+      </g>
+    ))}
+    {years.map((year) => (<text class="tick" x={x(year)} y={HEIGHT - M.bottom + 26} text-anchor="middle">{year}</text>))}
+    <line class="axis" x1={M.left} x2={WIDTH - M.right} y1={HEIGHT - M.bottom} y2={HEIGHT - M.bottom} />
+    {showVote && (
+      <g>
+        <line class="vote-line" x1={voteX} x2={voteX} y1={M.top - 8} y2={HEIGHT - M.bottom} />
+        <text class="tick" x={voteX + (labelLeftOfMarker ? -6 : 6)} y={M.top - 12} text-anchor={labelLeftOfMarker ? 'end' : 'start'}>{t('voteYear')} {voteYear}</text>
+      </g>
+    )}
+    {scenarios.map((s) => {
+      const end = s.points[s.points.length - 1]!;
+      return (
+        <g>
+          <path class={`line ${s.key}`} d={path([last, ...s.points])!} />
+          {s.points.map((p) => (
+            <circle class="hit" cx={x(p.year)} cy={y(p.value)} r="8"><title>{`${p.year}, ${s.label}: ${fmt(p.value)}`}</title></circle>
+          ))}
+          <circle class={`dot ${s.key}`} cx={x(end.year)} cy={y(end.value)} r="5" />
+          <text class="value" x={x(end.year) + 10} y={y(end.value)} dominant-baseline="central">{fmt(end.value)}</text>
+        </g>
+      );
+    })}
+    <path class="line history" d={path(trend.series)!} />
+    {trend.series.map((p) => (
+      <circle class="dot history" cx={x(p.year)} cy={y(p.value)} r="5"><title>{`${p.year}: ${fmt(p.value)}`}</title></circle>
+    ))}
+    {scenarios.length === 0 && <text class="value" x={x(last.year) + 10} y={y(last.value)} dominant-baseline="central">{fmt(last.value)}</text>}
+  </svg>
+  <ChartTable
+    lang={lang}
+    caption={trend.title[lang]}
+    head={[t('year'), seriesLabel, ...scenarios.map((s) => s.label)]}
+    rows={allYears.map((year) => [String(year), at(trend.series, year), ...scenarios.map((s) => at(s.points, year))])}
+  />
+</figure>

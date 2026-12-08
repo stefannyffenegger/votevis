@@ -1,0 +1,30 @@
+---
+import Cite from './Cite.astro';
+import type { Vote } from '../lib/votes';
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
+
+interface Props { vote: Vote['data']; lang: Locale }
+const { vote, lang } = Astro.props;
+const impact = vote.impact!;
+const t = useTranslations(lang);
+---
+<section aria-labelledby="impact-h">
+  <h2 id="impact-h">{t('impact')}<Cite id={impact.source} sources={vote.sources} lang={lang} /></h2>
+  <table class="stack" role="table">
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">{t('group')}</th>
+        {impact.columns.map((c) => <th role="columnheader" scope="col">{c[lang]}</th>)}
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      {impact.rows.map((row) => (
+        <tr role="row">
+          <th role="rowheader" scope="row">{row.group[lang]}</th>
+          {row.cells.map((cell, i) => <td role="cell" data-label={impact.columns[i]![lang]}>{cell[lang]}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</section>

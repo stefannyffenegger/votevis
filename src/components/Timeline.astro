@@ -1,0 +1,61 @@
+---
+import Cite from './Cite.astro';
+import type { Vote } from '../lib/votes';
+import { useTranslations } from '../i18n/ui';
+import { formatDate, formatNumber, type Locale } from '../i18n/utils';
+
+interface Props { vote: Vote['data']; lang: Locale }
+const { vote, lang } = Astro.props;
+const t = useTranslations(lang);
+
+// The vote this page is about is placed into its own history.
+const current = {
+  date: vote.date,
+  title: vote.shortTitle,
+  kind: 'vote' as const,
+  yesPercent: vote.result?.yesPercent,
+  accepted: vote.result?.accepted,
+  source: vote.result?.source,
+  isThis: true,
+};
+const entries = [...vote.timeline.map((e) => ({ ...e, isThis: false })), current].sort(
+  (a, b) => a.date.getTime() - b.date.getTime(),
+);
+const pct = (v: number) => `${formatNumber(v, lang, { maximumFractionDigits: 2 })} %`;
+---
+<section aria-labelledby="timeline-h">
+  <h2 id="timeline-h">{t('timeline')}</h2>
+  <ol class="timeline">
+    {entries.map((e) => (
+      <li class:list={[{ 'is-this': e.isThis, 'is-vote': e.kind === 'vote' }]}>
+        <p class="meta">
+          <time datetime={e.date.toISOString().slice(0, 10)}>{formatDate(e.date, lang)}</time>
+          · {e.isThis ? t('thisVote') : t(`kind_${e.kind}`)}
+        </p>
+        <p class="title">{e.title[lang]}{e.source && <Cite id={e.source} sources={vote.sources} lang={lang} />}</p>
+        {e.yesPercent !== undefined && (
+          <div class="result">
+            {/* bar is decorative: the text next to it states the same values */}
+            <span class="bar" aria-hidden="true"><span class="fill" style={`width:${e.yesPercent}%`}></span><span class="half"></span></span>
+            <span class="num">{t('yesShare')} {pct(e.yesPercent)}{e.accepted !== undefined && ` · ${e.accepted ? t('accepted') : t('rejected')}`}</span>
+          </div>
+        )}
+      </li>
+    ))}
+  </ol>
+</section>
+<style>
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 1.25rem; border-left: 2px solid var(--axis); }
+  li { position: relative; padding-bottom: 1.25rem; }
+  li::before { content: ''; position: absolute; left: calc(-1.25rem - 7px); top: 0.4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--c-before); border: 2px solid var(--page); box-sizing: content-box; margin-left: -2px; }
+  li.is-this::before { background: var(--c-after); }
+  p { margin: 0; }
+  .meta { font-size: 0.85rem; color: var(--text-2); }
+  .title { font-weight: 600; }
+  .result { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.75rem; font-size: 0.9rem; }
+  .bar { position: relative; width: min(100%, 16rem); height: 8px; background: var(--grid); border-radius: 4px; }
+  .fill { position: absolute; inset: 0 auto 0 0; background: var(--c-before); border-radius: 0 4px 4px 0; }
+  .is-this .fill { background: var(--c-after); }
+  .half { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--text); }
+  .num { font-variant-numeric: tabular-nums; }
+</style>
