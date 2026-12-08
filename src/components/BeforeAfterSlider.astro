@@ -6,16 +6,18 @@
 import { useTranslations } from '../i18n/ui';
 import type { Locale } from '../i18n/utils';
 
-interface Props { lang: Locale }
-const { lang } = Astro.props;
+interface Props { lang: Locale; labels?: { before: Record<Locale, string>; after: Record<Locale, string> } }
+const { lang, labels } = Astro.props;
 const t = useTranslations(lang);
+const before = labels?.before[lang] ?? t('before');
+const after = labels?.after[lang] ?? t('after');
 ---
 <before-after>
   <div class="controls" hidden>
     <button type="button" aria-label={t('toggle')}>⇄</button>
-    <span aria-hidden="true">{t('before')}</span>
-    <input type="range" min="0" max="100" step="1" value="100" aria-label={t('toggle')} data-before={t('before')} data-after={t('after')} />
-    <span aria-hidden="true">{t('after')}</span>
+    <span aria-hidden="true">{before}</span>
+    <input type="range" min="0" max="100" step="1" value="100" aria-label={t('toggle')} data-before={before} data-after={after} />
+    <span aria-hidden="true">{after}</span>
   </div>
   <slot />
 </before-after>
@@ -43,7 +45,7 @@ const t = useTranslations(lang);
 
 <style>
   before-after { display: block; }
-  .controls { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; font-size: 0.9rem; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.5rem; font-size: 0.9rem; }
   .controls[hidden] { display: none; }
   input { width: 9rem; accent-color: var(--c-after); }
   button { font: inherit; min-width: 2.5rem; min-height: 2.25rem; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }

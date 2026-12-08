@@ -2,7 +2,7 @@
 import Cite from './Cite.astro';
 import type { Vote } from '../lib/votes';
 import { useTranslations } from '../i18n/ui';
-import type { Locale } from '../i18n/utils';
+import { localize, type Locale } from '../i18n/utils';
 
 interface Props { vote: Vote['data']; lang: Locale }
 const { vote, lang } = Astro.props;
@@ -13,14 +13,14 @@ const t = useTranslations(lang);
   <ul class="facts">
     {vote.keyFacts.map((f) => (
       <li class="card">
-        <span class="value">{typeof f.value === 'string' ? f.value : f.value[lang]}</span>
+        <span class="value">{localize(f.value, lang)}</span>
         <span>{f.label[lang]}<Cite id={f.source} sources={vote.sources} lang={lang} /></span>
       </li>
     ))}
   </ul>
 </section>
 <style>
-  .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
-  li { display: flex; flex-direction: column; }
+  .facts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  li { flex: 1 1 min(100%, 20rem); display: flex; flex-direction: column; hyphens: auto; }
   .value { font-size: 2.25rem; font-weight: 650; line-height: 1.2; }
 </style>

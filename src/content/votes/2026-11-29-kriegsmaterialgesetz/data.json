@@ -1,0 +1,478 @@
+{
+  "date": "2026-11-29",
+  "type": "referendum_optional",
+  "topic": "security",
+  "status": "past",
+  "title": {
+    "de": "Änderung des Bundesgesetzes über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)",
+    "fr": "Modification de la loi fédérale sur le matériel de guerre (LFMG)",
+    "it": "Modifica della legge federale sul materiale bellico (LMB)"
+  },
+  "shortTitle": {
+    "de": "Kriegsmaterialgesetz",
+    "fr": "Loi sur le matériel de guerre",
+    "it": "Legge sul materiale bellico"
+  },
+  "result": {
+    "yesPercent": 54.3,
+    "accepted": true,
+    "provisional": true,
+    "source": "results"
+  },
+  "keyFacts": [
+    {
+      "value": {
+        "de": "950 Mio.",
+        "fr": "950 mio",
+        "it": "950 mio."
+      },
+      "label": {
+        "de": "Franken (rund): Wert der Kriegsmaterialexporte 2025",
+        "fr": "de francs (environ) : exportations de matériel de guerre en 2025",
+        "it": "di franchi (circa): esportazioni di materiale bellico nel 2025"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "86 %",
+        "fr": "86 %",
+        "it": "86 %"
+      },
+      "label": {
+        "de": "davon gingen nach Europa",
+        "fr": "destinés à l’Europe",
+        "it": "destinate all’Europa"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "36",
+        "fr": "36",
+        "it": "36"
+      },
+      "label": {
+        "de": "Partnerstaaten, für die neu eine Ausnahme gilt",
+        "fr": "États partenaires bénéficiant désormais d’une exception",
+        "it": "Stati partner per i quali vale ora un’eccezione"
+      },
+      "source": "booklet"
+    }
+  ],
+  "sideBySide": [
+    {
+      "aspect": {
+        "de": "Export an ein Land in einem bewaffneten Konflikt",
+        "fr": "Exportation vers un pays impliqué dans un conflit armé",
+        "it": "Esportazione verso un Paese in un conflitto armato"
+      },
+      "current": {
+        "de": "Wird nicht bewilligt",
+        "fr": "N’est pas autorisée",
+        "it": "Non è autorizzata"
+      },
+      "proposal": {
+        "de": "Für 36 Partnerstaaten in der Regel bewilligt, wenn Neutralität und Interessen der Schweiz es zulassen",
+        "fr": "En règle générale autorisée pour 36 États partenaires, si la neutralité et les intérêts de la Suisse le permettent",
+        "it": "Di regola autorizzata per 36 Stati partner, se neutralità e interessi della Svizzera lo consentono"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Abweichen von den Bewilligungskriterien",
+        "fr": "Déroger aux critères d’autorisation",
+        "it": "Deroga ai criteri di autorizzazione"
+      },
+      "current": {
+        "de": "Der Bundesrat hat kaum Spielraum",
+        "fr": "Le Conseil fédéral n’a guère de marge de manœuvre",
+        "it": "Il Consiglio federale non ha quasi margine di manovra"
+      },
+      "proposal": {
+        "de": "Möglich bei ausserordentlichen Umständen zur Wahrung der Interessen der Schweiz",
+        "fr": "Possible en cas de circonstances exceptionnelles, pour préserver les intérêts de la Suisse",
+        "it": "Possibile in circostanze straordinarie per salvaguardare gli interessi della Svizzera"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Weitergabe an andere Länder",
+        "fr": "Réexportation vers d’autres pays",
+        "it": "Riesportazione verso altri Paesi"
+      },
+      "current": {
+        "de": "Käufer müssen zusichern, nur mit Zustimmung der Schweiz weiterzugeben",
+        "fr": "Les acheteurs s’engagent à ne réexporter qu’avec l’accord de la Suisse",
+        "it": "Gli acquirenti si impegnano a trasferire solo con il consenso della Svizzera"
+      },
+      "proposal": {
+        "de": "Zusicherung nur noch verlangt, wenn aussen-, neutralitäts- oder sicherheitspolitisch nötig",
+        "fr": "Déclaration exigée seulement si la politique extérieure, la neutralité ou la sécurité l’imposent",
+        "it": "Dichiarazione richiesta solo se necessario per politica estera, neutralità o sicurezza"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Völkerrecht und Neutralitätsrecht",
+        "fr": "Droit international et droit de la neutralité",
+        "it": "Diritto internazionale e diritto della neutralità"
+      },
+      "current": {
+        "de": "Müssen eingehalten werden",
+        "fr": "Doivent être respectés",
+        "it": "Devono essere rispettati"
+      },
+      "proposal": {
+        "de": "Müssen weiterhin eingehalten werden",
+        "fr": "Doivent toujours être respectés",
+        "it": "Devono continuare a essere rispettati"
+      },
+      "source": "booklet"
+    }
+  ],
+  "impact": {
+    "columns": [
+      {
+        "de": "Was ändert sich?",
+        "fr": "Qu’est-ce qui change ?",
+        "it": "Che cosa cambia?"
+      }
+    ],
+    "source": "booklet",
+    "rows": [
+      {
+        "group": {
+          "de": "36 Partnerstaaten (v. a. europäische Länder, USA, Japan)",
+          "fr": "36 États partenaires (surtout pays européens, États-Unis, Japon)",
+          "it": "36 Stati partner (soprattutto Paesi europei, USA, Giappone)"
+        },
+        "cells": [
+          {
+            "de": "Können auch in einem Konflikt beliefert werden, soweit die Neutralität es zulässt.",
+            "fr": "Peuvent être livrés même en cas de conflit, si la neutralité le permet.",
+            "it": "Possono essere riforniti anche in caso di conflitto, se la neutralità lo consente."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Ukraine",
+          "fr": "Ukraine",
+          "it": "Ucraina"
+        },
+        "cells": [
+          {
+            "de": "Steht nicht auf der Liste der Partnerstaaten.",
+            "fr": "Ne figure pas sur la liste des États partenaires.",
+            "it": "Non figura nell’elenco degli Stati partner."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Bereits geliefertes Kriegsmaterial",
+          "fr": "Matériel de guerre déjà livré",
+          "it": "Materiale bellico già fornito"
+        },
+        "cells": [
+          {
+            "de": "Frühere Zusicherungen bleiben verbindlich.",
+            "fr": "Les anciennes déclarations restent contraignantes.",
+            "it": "Le dichiarazioni precedenti restano vincolanti."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Schweizer Rüstungsindustrie",
+          "fr": "Industrie suisse de l’armement",
+          "it": "Industria svizzera dell’armamento"
+        },
+        "cells": [
+          {
+            "de": "Erleichterte Ausfuhr an Partnerstaaten.",
+            "fr": "Exportations facilitées vers les États partenaires.",
+            "it": "Esportazioni facilitate verso gli Stati partner."
+          }
+        ]
+      }
+    ]
+  },
+  "trends": [
+    {
+      "id": "exports",
+      "title": {
+        "de": "Kriegsmaterialexporte seit 2005",
+        "fr": "Exportations de matériel de guerre depuis 2005",
+        "it": "Esportazioni di materiale bellico dal 2005"
+      },
+      "unit": {
+        "de": "Mio. CHF",
+        "fr": "mio CHF",
+        "it": "mio. CHF"
+      },
+      "note": {
+        "de": "Tatsächliche Ausfuhren, nicht um die Teuerung bereinigt.",
+        "fr": "Exportations effectives, non corrigées du renchérissement.",
+        "it": "Esportazioni effettive, non adeguate al rincaro."
+      },
+      "series": [
+        {
+          "year": 2005,
+          "value": 258.7
+        },
+        {
+          "year": 2006,
+          "value": 397.6
+        },
+        {
+          "year": 2007,
+          "value": 464.5
+        },
+        {
+          "year": 2008,
+          "value": 722.0
+        },
+        {
+          "year": 2009,
+          "value": 727.7
+        },
+        {
+          "year": 2010,
+          "value": 640.5
+        },
+        {
+          "year": 2011,
+          "value": 872.7
+        },
+        {
+          "year": 2012,
+          "value": 700.4
+        },
+        {
+          "year": 2013,
+          "value": 461.2
+        },
+        {
+          "year": 2014,
+          "value": 563.5
+        },
+        {
+          "year": 2015,
+          "value": 446.6
+        },
+        {
+          "year": 2016,
+          "value": 411.9
+        },
+        {
+          "year": 2017,
+          "value": 446.8
+        },
+        {
+          "year": 2018,
+          "value": 509.9
+        },
+        {
+          "year": 2019,
+          "value": 728.0
+        },
+        {
+          "year": 2020,
+          "value": 901.2
+        },
+        {
+          "year": 2021,
+          "value": 742.8
+        },
+        {
+          "year": 2022,
+          "value": 955.0
+        },
+        {
+          "year": 2023,
+          "value": 696.8
+        },
+        {
+          "year": 2024,
+          "value": 664.7
+        },
+        {
+          "year": 2025,
+          "value": 948.2
+        }
+      ],
+      "source": "seco"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1972-09-24",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative für ein Waffenausfuhrverbot",
+        "fr": "Initiative pour l’interdiction d’exporter des armes",
+        "it": "Iniziativa per il divieto di esportare armi"
+      },
+      "yesPercent": 49.67,
+      "accepted": false,
+      "source": "sv-231"
+    },
+    {
+      "date": "1997-06-08",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative für ein Verbot der Kriegsmaterialausfuhr",
+        "fr": "Initiative pour l’interdiction d’exporter du matériel de guerre",
+        "it": "Iniziativa per il divieto di esportare materiale bellico"
+      },
+      "yesPercent": 22.5,
+      "accepted": false,
+      "source": "sv-435"
+    },
+    {
+      "date": "2009-11-29",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative für ein Verbot von Kriegsmaterial-Exporten",
+        "fr": "Initiative pour l’interdiction d’exporter du matériel de guerre",
+        "it": "Iniziativa per il divieto di esportare materiale bellico"
+      },
+      "yesPercent": 31.77,
+      "accepted": false,
+      "source": "sv-546"
+    },
+    {
+      "date": "2020-11-29",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative gegen die Finanzierung von Kriegsmaterialproduzenten",
+        "fr": "Initiative contre le financement des producteurs de matériel de guerre",
+        "it": "Iniziativa contro il finanziamento dei produttori di materiale bellico"
+      },
+      "yesPercent": 42.55,
+      "accepted": false,
+      "source": "sv-637"
+    },
+    {
+      "date": "2021-10-01",
+      "kind": "law",
+      "title": {
+        "de": "Das Parlament verschärft die Bewilligungskriterien",
+        "fr": "Le Parlement durcit les critères d’autorisation",
+        "it": "Il Parlamento inasprisce i criteri di autorizzazione"
+      },
+      "source": "booklet",
+      "precision": "month"
+    },
+    {
+      "date": "2022-02-24",
+      "kind": "event",
+      "title": {
+        "de": "Russland greift die Ukraine an",
+        "fr": "La Russie attaque l’Ukraine",
+        "it": "La Russia attacca l’Ucraina"
+      },
+      "source": "booklet",
+      "precision": "month"
+    },
+    {
+      "date": "2025-12-19",
+      "kind": "law",
+      "title": {
+        "de": "Das Parlament beschliesst die Lockerung",
+        "fr": "Le Parlement adopte l’assouplissement",
+        "it": "Il Parlamento adotta l’allentamento"
+      },
+      "source": "booklet"
+    }
+  ],
+  "sources": [
+    {
+      "id": "booklet",
+      "publisher": {
+        "de": "Schweizerische Bundeskanzlei",
+        "fr": "Chancellerie fédérale suisse",
+        "it": "Cancelleria federale svizzera"
+      },
+      "title": {
+        "de": "Erläuterungen des Bundesrates, Volksabstimmung vom 29. November 2026",
+        "fr": "Explications du Conseil fédéral, votation populaire du 29 novembre 2026",
+        "it": "Spiegazioni del Consiglio federale, votazione popolare del 29 novembre 2026"
+      },
+      "url": {
+        "de": "https://swissvotes.ch/vote/690.00/brochure-de.pdf",
+        "fr": "https://swissvotes.ch/vote/690.00/brochure-fr.pdf",
+        "it": "https://www.admin.ch/dam/it/sd-web/HXhFMFWOaa6u/BAR_Erlaeuterungen_Nov26_IT_v4.pdf"
+      }
+    },
+    {
+      "id": "results",
+      "publisher": {
+        "de": "Bundesamt für Statistik",
+        "fr": "Office fédéral de la statistique",
+        "it": "Ufficio federale di statistica"
+      },
+      "title": {
+        "de": "Abstimmungsresultate vom 29. November 2026 (offene Daten, JSON)",
+        "fr": "Résultats de la votation du 29 novembre 2026 (données ouvertes, JSON)",
+        "it": "Risultati della votazione del 29 novembre 2026 (dati aperti, JSON)"
+      },
+      "url": "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20261129-eidgAbstimmung.json"
+    },
+    {
+      "id": "seco",
+      "publisher": "SECO",
+      "title": {
+        "de": "Ausfuhr von Kriegsmaterial im Jahr 2025 (Dossier mit Zeitreihe)",
+        "fr": "Exportations de matériel de guerre en 2025 (dossier avec série chronologique)",
+        "it": "Esportazione di materiale bellico nel 2025 (dossier con serie storica, in tedesco e francese)"
+      },
+      "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/03/06/0f441361-33c8-43fc-a53b-3169b97bd0b2.pdf"
+    },
+    {
+      "id": "sv-231",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 24. September 1972",
+        "fr": "Votation du 24 septembre 1972",
+        "it": "Votazione del 24 settembre 1972"
+      },
+      "url": "https://swissvotes.ch/vote/231.00"
+    },
+    {
+      "id": "sv-435",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 8. Juni 1997",
+        "fr": "Votation du 8 juin 1997",
+        "it": "Votazione dell’8 giugno 1997"
+      },
+      "url": "https://swissvotes.ch/vote/435.00"
+    },
+    {
+      "id": "sv-546",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 29. November 2009",
+        "fr": "Votation du 29 novembre 2009",
+        "it": "Votazione del 29 novembre 2009"
+      },
+      "url": "https://swissvotes.ch/vote/546.00"
+    },
+    {
+      "id": "sv-637",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 29. November 2020",
+        "fr": "Votation du 29 novembre 2020",
+        "it": "Votazione del 29 novembre 2020"
+      },
+      "url": "https://swissvotes.ch/vote/637.00"
+    }
+  ]
+}

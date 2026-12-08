@@ -1,0 +1,584 @@
+{
+  "date": "2026-11-29",
+  "type": "referendum_mandatory",
+  "topic": "social",
+  "status": "past",
+  "title": {
+    "de": "Bundesbeschluss über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer",
+    "fr": "Arrêté fédéral sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
+    "it": "Decreto federale sul finanziamento supplementare dell’AVS mediante un aumento dell’imposta sul valore aggiunto"
+  },
+  "shortTitle": {
+    "de": "Mehrwertsteuer für die AHV",
+    "fr": "TVA en faveur de l’AVS",
+    "it": "IVA a favore dell’AVS"
+  },
+  "result": {
+    "yesPercent": 44.8,
+    "accepted": false,
+    "provisional": true,
+    "source": "results",
+    "cantonsYes": 1.5
+  },
+  "keyFacts": [
+    {
+      "value": {
+        "de": "+0.4",
+        "fr": "+0,4",
+        "it": "+0.4"
+      },
+      "label": {
+        "de": "Prozentpunkte höherer Normalsatz der Mehrwertsteuer",
+        "fr": "point de pourcentage de plus sur le taux normal de TVA",
+        "it": "punti percentuali in più sull’aliquota normale IVA"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "1.4 Mrd.",
+        "fr": "1,4 mia",
+        "it": "1.4 mia."
+      },
+      "label": {
+        "de": "Franken geschätzte Zusatzeinnahmen pro Jahr für die AHV ab 2029",
+        "fr": "de francs de recettes supplémentaires estimées par an pour l’AVS dès 2029",
+        "it": "di franchi di entrate supplementari stimate all’anno per l’AVS dal 2029"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "CHF 180",
+        "fr": "CHF 180",
+        "it": "CHF 180"
+      },
+      "label": {
+        "de": "geschätzte Mehrbelastung pro Haushalt und Jahr",
+        "fr": "de charge supplémentaire estimée par ménage et par an",
+        "it": "di onere supplementare stimato per economia domestica all’anno"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "2028",
+        "fr": "2028",
+        "it": "2028"
+      },
+      "label": {
+        "de": "frühester Beginn der höheren Steuer",
+        "fr": "entrée en vigueur au plus tôt",
+        "it": "entrata in vigore al più presto"
+      },
+      "source": "booklet"
+    }
+  ],
+  "columnLabels": {
+    "current": {
+      "de": "Ohne Erhöhung",
+      "fr": "Sans relèvement",
+      "it": "Senza aumento"
+    },
+    "proposal": {
+      "de": "Mit Erhöhung",
+      "fr": "Avec relèvement",
+      "it": "Con l’aumento"
+    }
+  },
+  "sideBySide": [
+    {
+      "aspect": {
+        "de": "Normalsatz",
+        "fr": "Taux normal",
+        "it": "Aliquota normale"
+      },
+      "current": {
+        "de": "8.1 %",
+        "fr": "8,1 %",
+        "it": "8.1 %"
+      },
+      "proposal": {
+        "de": "8.5 %",
+        "fr": "8,5 %",
+        "it": "8.5 %"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Sondersatz für Beherbergung",
+        "fr": "Taux spécial pour l’hébergement",
+        "it": "Aliquota speciale per l’alloggio"
+      },
+      "current": {
+        "de": "3.8 %",
+        "fr": "3,8 %",
+        "it": "3.8 %"
+      },
+      "proposal": {
+        "de": "4.0 %",
+        "fr": "4,0 %",
+        "it": "4.0 %"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Reduzierter Satz (z. B. Lebensmittel, Medikamente, Bücher)",
+        "fr": "Taux réduit (p. ex. denrées alimentaires, médicaments, livres)",
+        "it": "Aliquota ridotta (p. es. derrate alimentari, medicinali, libri)"
+      },
+      "current": {
+        "de": "2.6 %",
+        "fr": "2,6 %",
+        "it": "2.6 %"
+      },
+      "proposal": {
+        "de": "2.6 % (unverändert)",
+        "fr": "2,6 % (inchangé)",
+        "it": "2.6 % (invariata)"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Jährliches Defizit der AHV im Jahr 2035",
+        "fr": "Déficit annuel de l’AVS en 2035",
+        "it": "Deficit annuo dell’AVS nel 2035"
+      },
+      "current": {
+        "de": "Fast 5 Milliarden Franken",
+        "fr": "Près de 5 milliards de francs",
+        "it": "Quasi 5 miliardi di franchi"
+      },
+      "proposal": {
+        "de": "Rund 3 Milliarden Franken",
+        "fr": "Environ 3 milliards de francs",
+        "it": "Circa 3 miliardi di franchi"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "AHV-Reserven im Jahr 2035",
+        "fr": "Réserves de l’AVS en 2035",
+        "it": "Riserve dell’AVS nel 2035"
+      },
+      "current": {
+        "de": "Rund 50 % einer Jahresausgabe",
+        "fr": "Environ 50 % des dépenses d’une année",
+        "it": "Circa il 50 % delle uscite annue"
+      },
+      "proposal": {
+        "de": "Knapp 70 % einer Jahresausgabe",
+        "fr": "Un peu moins de 70 % des dépenses d’une année",
+        "it": "Poco meno del 70 % delle uscite annue"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "13. AHV-Rente",
+        "fr": "13e rente AVS",
+        "it": "13esima mensilità AVS"
+      },
+      "current": {
+        "de": "Wird ausbezahlt",
+        "fr": "Est versée",
+        "it": "Viene versata"
+      },
+      "proposal": {
+        "de": "Wird ausbezahlt, zur Hälfte der Mehrkosten finanziert (mit dem Bundesbeitrag)",
+        "fr": "Est versée, la moitié des coûts environ étant couverte (avec la contribution fédérale)",
+        "it": "Viene versata, con circa metà dei costi coperta (insieme al contributo federale)"
+      },
+      "source": "booklet"
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "vat-rates",
+      "title": {
+        "de": "Mehrwertsteuersätze",
+        "fr": "Taux de TVA",
+        "it": "Aliquote IVA"
+      },
+      "unit": "%",
+      "labels": {
+        "before": {
+          "de": "Ohne Erhöhung",
+          "fr": "Sans relèvement",
+          "it": "Senza aumento"
+        },
+        "after": {
+          "de": "Mit Erhöhung",
+          "fr": "Avec relèvement",
+          "it": "Con l’aumento"
+        }
+      },
+      "source": "booklet",
+      "items": [
+        {
+          "label": {
+            "de": "Normalsatz",
+            "fr": "Taux normal",
+            "it": "Aliquota normale"
+          },
+          "before": 8.1,
+          "after": 8.5
+        },
+        {
+          "label": {
+            "de": "Beherbergung",
+            "fr": "Hébergement",
+            "it": "Alloggio"
+          },
+          "before": 3.8,
+          "after": 4.0
+        },
+        {
+          "label": {
+            "de": "Reduzierter Satz",
+            "fr": "Taux réduit",
+            "it": "Aliquota ridotta"
+          },
+          "before": 2.6,
+          "after": 2.6
+        }
+      ]
+    },
+    {
+      "id": "deficit",
+      "title": {
+        "de": "Geschätztes AHV-Defizit 2035 (gerundet)",
+        "fr": "Déficit de l’AVS estimé en 2035 (arrondi)",
+        "it": "Deficit AVS stimato nel 2035 (arrotondato)"
+      },
+      "unit": {
+        "de": "Mrd. CHF",
+        "fr": "mia CHF",
+        "it": "mia. CHF"
+      },
+      "labels": {
+        "before": {
+          "de": "Ohne Erhöhung",
+          "fr": "Sans relèvement",
+          "it": "Senza aumento"
+        },
+        "after": {
+          "de": "Mit Erhöhung",
+          "fr": "Avec relèvement",
+          "it": "Con l’aumento"
+        }
+      },
+      "source": "booklet",
+      "items": [
+        {
+          "label": {
+            "de": "Jährliches Defizit",
+            "fr": "Déficit annuel",
+            "it": "Deficit annuo"
+          },
+          "before": 5,
+          "after": 3
+        }
+      ]
+    },
+    {
+      "id": "fund",
+      "title": {
+        "de": "Geschätzte AHV-Reserven 2035 (gerundet)",
+        "fr": "Réserves de l’AVS estimées en 2035 (arrondi)",
+        "it": "Riserve AVS stimate nel 2035 (arrotondate)"
+      },
+      "unit": "%",
+      "labels": {
+        "before": {
+          "de": "Ohne Erhöhung",
+          "fr": "Sans relèvement",
+          "it": "Senza aumento"
+        },
+        "after": {
+          "de": "Mit Erhöhung",
+          "fr": "Avec relèvement",
+          "it": "Con l’aumento"
+        }
+      },
+      "source": "booklet",
+      "items": [
+        {
+          "label": {
+            "de": "In % einer Jahresausgabe",
+            "fr": "En % des dépenses d’une année",
+            "it": "In % delle uscite annue"
+          },
+          "before": 50,
+          "after": 70
+        }
+      ]
+    }
+  ],
+  "impact": {
+    "columns": [
+      {
+        "de": "Geschätzte Mehrbelastung pro Monat",
+        "fr": "Charge supplémentaire estimée par mois",
+        "it": "Onere supplementare stimato al mese"
+      }
+    ],
+    "source": "booklet",
+    "rows": [
+      {
+        "group": {
+          "de": "Haushalte mit bis 4600 Franken Bruttoeinkommen pro Monat",
+          "fr": "Ménages avec un revenu brut jusqu’à 4600 francs par mois",
+          "it": "Economie domestiche con un reddito lordo fino a 4600 franchi al mese"
+        },
+        "cells": [
+          {
+            "de": "rund 7 Franken",
+            "fr": "environ 7 francs",
+            "it": "circa 7 franchi"
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Haushalte mit 6700 bis 9400 Franken",
+          "fr": "Ménages avec 6700 à 9400 francs",
+          "it": "Economie domestiche con 6700–9400 franchi"
+        },
+        "cells": [
+          {
+            "de": "rund 13 Franken",
+            "fr": "environ 13 francs",
+            "it": "circa 13 franchi"
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Haushalte mit mehr als 13 400 Franken",
+          "fr": "Ménages avec plus de 13 400 francs",
+          "it": "Economie domestiche con oltre 13 400 franchi"
+        },
+        "cells": [
+          {
+            "de": "rund 28 Franken",
+            "fr": "environ 28 francs",
+            "it": "circa 28 franchi"
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Durchschnitt aller Haushalte",
+          "fr": "Moyenne des ménages",
+          "it": "Media delle economie domestiche"
+        },
+        "cells": [
+          {
+            "de": "15 Franken (Basis 2018–2019, effektiv eher etwas mehr)",
+            "fr": "15 francs (base 2018-2019, la charge réelle devrait être un peu plus élevée)",
+            "it": "15 franchi (base 2018–2019, l’onere effettivo sarà probabilmente un po’ più alto)"
+          }
+        ]
+      }
+    ]
+  },
+  "trends": [
+    {
+      "id": "pensions",
+      "title": {
+        "de": "Immer mehr Altersrenten",
+        "fr": "Toujours plus de rentes de vieillesse",
+        "it": "Sempre più rendite di vecchiaia"
+      },
+      "unit": {
+        "de": "Mio. Renten",
+        "fr": "millions de rentes",
+        "it": "milioni di rendite"
+      },
+      "note": {
+        "de": "Altersrenten im Dezember, Wohnsitz in der Schweiz und im Ausland.",
+        "fr": "Rentes de vieillesse en décembre, en Suisse et à l’étranger.",
+        "it": "Rendite di vecchiaia in dicembre, in Svizzera e all’estero."
+      },
+      "series": [
+        {
+          "year": 1948,
+          "value": 0.217
+        },
+        {
+          "year": 1960,
+          "value": 0.686
+        },
+        {
+          "year": 1980,
+          "value": 1.03
+        },
+        {
+          "year": 1990,
+          "value": 1.225
+        },
+        {
+          "year": 2000,
+          "value": 1.516
+        },
+        {
+          "year": 2010,
+          "value": 1.981
+        },
+        {
+          "year": 2020,
+          "value": 2.439
+        },
+        {
+          "year": 2023,
+          "value": 2.546
+        },
+        {
+          "year": 2025,
+          "value": 2.635
+        }
+      ],
+      "source": "bsv-stats"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2017-09-24",
+      "kind": "vote",
+      "title": {
+        "de": "Zusatzfinanzierung der AHV über die Mehrwertsteuer",
+        "fr": "Financement additionnel de l’AVS par la TVA",
+        "it": "Finanziamento supplementare dell’AVS mediante l’IVA"
+      },
+      "yesPercent": 49.95,
+      "accepted": false,
+      "source": "sv-614"
+    },
+    {
+      "date": "2022-09-25",
+      "kind": "vote",
+      "title": {
+        "de": "Höhere Mehrwertsteuer für die AHV (AHV 21)",
+        "fr": "Relèvement de la TVA en faveur de l’AVS (AVS 21)",
+        "it": "Aumento dell’IVA a favore dell’AVS (AVS 21)"
+      },
+      "yesPercent": 55.07,
+      "accepted": true,
+      "source": "sv-659"
+    },
+    {
+      "date": "2024-03-03",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative für eine 13. AHV-Rente",
+        "fr": "Initiative pour une 13e rente AVS",
+        "it": "Iniziativa per una 13esima mensilità AVS"
+      },
+      "yesPercent": 58.25,
+      "accepted": true,
+      "source": "sv-665"
+    },
+    {
+      "date": "2026-06-19",
+      "kind": "law",
+      "title": {
+        "de": "Das Parlament beschliesst die höhere Mehrwertsteuer",
+        "fr": "Le Parlement adopte le relèvement de la TVA",
+        "it": "Il Parlamento adotta l’aumento dell’IVA"
+      },
+      "source": "booklet"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "event",
+      "title": {
+        "de": "Die 13. AHV-Rente wird Anfang Dezember erstmals ausbezahlt",
+        "fr": "Premier versement de la 13e rente AVS début décembre",
+        "it": "Primo versamento della 13esima AVS a inizio dicembre"
+      },
+      "source": "bsv-impl",
+      "precision": "month"
+    }
+  ],
+  "sources": [
+    {
+      "id": "booklet",
+      "publisher": {
+        "de": "Schweizerische Bundeskanzlei",
+        "fr": "Chancellerie fédérale suisse",
+        "it": "Cancelleria federale svizzera"
+      },
+      "title": {
+        "de": "Erläuterungen des Bundesrates, Volksabstimmung vom 29. November 2026",
+        "fr": "Explications du Conseil fédéral, votation populaire du 29 novembre 2026",
+        "it": "Spiegazioni del Consiglio federale, votazione popolare del 29 novembre 2026"
+      },
+      "url": {
+        "de": "https://swissvotes.ch/vote/690.00/brochure-de.pdf",
+        "fr": "https://swissvotes.ch/vote/690.00/brochure-fr.pdf",
+        "it": "https://www.admin.ch/dam/it/sd-web/HXhFMFWOaa6u/BAR_Erlaeuterungen_Nov26_IT_v4.pdf"
+      }
+    },
+    {
+      "id": "results",
+      "publisher": {
+        "de": "Bundesamt für Statistik",
+        "fr": "Office fédéral de la statistique",
+        "it": "Ufficio federale di statistica"
+      },
+      "title": {
+        "de": "Abstimmungsresultate vom 29. November 2026 (offene Daten, JSON)",
+        "fr": "Résultats de la votation du 29 novembre 2026 (données ouvertes, JSON)",
+        "it": "Risultati della votazione del 29 novembre 2026 (dati aperti, JSON)"
+      },
+      "url": "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20261129-eidgAbstimmung.json"
+    },
+    {
+      "id": "bsv-stats",
+      "publisher": "Bundesamt für Sozialversicherungen (BSV)",
+      "title": "AHV-Statistik: Anzahl Renten seit 1948 (Excel)",
+      "url": "https://www.bsv.admin.ch/dam/de/sd-web/kYfGwzgUUdyA/AHV_Bez_RentSum_RentDurch_D.xlsx"
+    },
+    {
+      "id": "bsv-impl",
+      "publisher": "Bundesamt für Sozialversicherungen (BSV)",
+      "title": "Umsetzung der 13. AHV-Rente",
+      "url": "https://www.bsv.admin.ch/de/umsetzung-13-ahv-rente"
+    },
+    {
+      "id": "sv-614",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 24. September 2017",
+        "fr": "Votation du 24 septembre 2017",
+        "it": "Votazione del 24 settembre 2017"
+      },
+      "url": "https://swissvotes.ch/vote/614.00"
+    },
+    {
+      "id": "sv-659",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 25. September 2022",
+        "fr": "Votation du 25 septembre 2022",
+        "it": "Votazione del 25 settembre 2022"
+      },
+      "url": "https://swissvotes.ch/vote/659.00"
+    },
+    {
+      "id": "sv-665",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 3. März 2024",
+        "fr": "Votation du 3 mars 2024",
+        "it": "Votazione del 3 marzo 2024"
+      },
+      "url": "https://swissvotes.ch/vote/665.00"
+    }
+  ]
+}

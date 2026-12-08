@@ -1,0 +1,444 @@
+{
+  "date": "2026-11-29",
+  "type": "initiative",
+  "topic": "tax",
+  "status": "past",
+  "title": {
+    "de": "Volksinitiative «Ja zu fairen Bundessteuern auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!»",
+    "fr": "Initiative populaire « Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage ! »",
+    "it": "Iniziativa popolare «Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio!»"
+  },
+  "shortTitle": {
+    "de": "Ehepaarbesteuerung",
+    "fr": "Imposition des couples mariés",
+    "it": "Imposizione dei coniugi"
+  },
+  "result": {
+    "yesPercent": 41.12,
+    "accepted": false,
+    "provisional": true,
+    "source": "results",
+    "cantonsYes": 2.5
+  },
+  "keyFacts": [
+    {
+      "value": {
+        "de": "690 000",
+        "fr": "690 000",
+        "it": "690 000"
+      },
+      "label": {
+        "de": "Ehepaare zahlten bei der Bundessteuer mindestens 10 % mehr als vergleichbare Unverheiratete (Schätzung für 2022)",
+        "fr": "couples mariés payaient au moins 10 % d’impôt fédéral de plus que des concubins comparables (estimation pour 2022)",
+        "it": "coppie sposate pagavano almeno il 10 % di imposta federale in più di coppie non sposate comparabili (stima per il 2022)"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "630 000",
+        "fr": "630 000",
+        "it": "630 000"
+      },
+      "label": {
+        "de": "Ehepaare zahlten mindestens 10 % weniger («Heiratsbonus»)",
+        "fr": "couples mariés payaient au moins 10 % de moins (« bonus au mariage »)",
+        "it": "coppie sposate pagavano almeno il 10 % in meno («bonus matrimoniale»)"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "0.68–3 Mrd.",
+        "fr": "0,68–3 mia",
+        "it": "0.68–3 mia."
+      },
+      "label": {
+        "de": "Franken geschätzte Mindereinnahmen pro Jahr, je nach Umsetzung",
+        "fr": "de francs de recettes en moins par an, selon la mise en œuvre",
+        "it": "di franchi di minori entrate all’anno, secondo l’attuazione"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "2032",
+        "fr": "2032",
+        "it": "2032"
+      },
+      "label": {
+        "de": "Ab dann gilt die schon angenommene Individualbesteuerung",
+        "fr": "entrée en vigueur de l’imposition individuelle déjà acceptée",
+        "it": "entrata in vigore dell’imposizione individuale già approvata"
+      },
+      "source": "booklet"
+    }
+  ],
+  "columnLabels": {
+    "current": {
+      "de": "Ohne Initiative (Individualbesteuerung ab 2032)",
+      "fr": "Sans l’initiative (imposition individuelle dès 2032)",
+      "it": "Senza l’iniziativa (imposizione individuale dal 2032)"
+    },
+    "proposal": {
+      "de": "Mit Initiative",
+      "fr": "Avec l’initiative",
+      "it": "Con l’iniziativa"
+    }
+  },
+  "sideBySide": [
+    {
+      "aspect": {
+        "de": "Bundessteuer von Ehepaaren",
+        "fr": "Impôt fédéral des couples mariés",
+        "it": "Imposta federale dei coniugi"
+      },
+      "current": {
+        "de": "Jede Person versteuert ihr eigenes Einkommen",
+        "fr": "Chaque personne est imposée sur son propre revenu",
+        "it": "Ogni persona è tassata sul proprio reddito"
+      },
+      "proposal": {
+        "de": "Die Einkommen werden zusammengerechnet; Ehepaare dürfen nicht benachteiligt werden",
+        "fr": "Les revenus sont additionnés ; les couples mariés ne doivent pas être désavantagés",
+        "it": "I redditi sono cumulati; i coniugi non devono essere svantaggiati"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Heiratsstrafe und Heiratsbonus",
+        "fr": "Pénalisation et bonus au mariage",
+        "it": "Penalizzazione e bonus matrimoniale"
+      },
+      "current": {
+        "de": "Beide werden abgeschafft",
+        "fr": "Les deux sont supprimés",
+        "it": "Entrambi sono aboliti"
+      },
+      "proposal": {
+        "de": "Keine Benachteiligung; ein Bonus für Ehepaare ist je nach Modell möglich",
+        "fr": "Pas de pénalisation ; un bonus est possible selon le modèle",
+        "it": "Nessuna penalizzazione; un bonus è possibile secondo il modello"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Steuererklärung",
+        "fr": "Déclaration d’impôt",
+        "it": "Dichiarazione d’imposta"
+      },
+      "current": {
+        "de": "Jede Person eine eigene",
+        "fr": "Une par personne",
+        "it": "Una per persona"
+      },
+      "proposal": {
+        "de": "Ehepaare weiterhin gemeinsam",
+        "fr": "Toujours commune pour les couples mariés",
+        "it": "Sempre comune per i coniugi"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Kantons- und Gemeindesteuern",
+        "fr": "Impôts cantonaux et communaux",
+        "it": "Imposte cantonali e comunali"
+      },
+      "current": {
+        "de": "Individualbesteuerung",
+        "fr": "Imposition individuelle",
+        "it": "Imposizione individuale"
+      },
+      "proposal": {
+        "de": "Nicht direkt betroffen: Individualbesteuerung bei Kantonen, gemeinsame beim Bund möglich",
+        "fr": "Pas directement concernés : imposition individuelle dans les cantons et commune à la Confédération possible",
+        "it": "Non direttamente toccate: possibile imposizione individuale nei Cantoni e congiunta a livello federale"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Anreiz, mehr zu arbeiten (Zweitverdienende)",
+        "fr": "Incitation à travailler davantage (second revenu)",
+        "it": "Incentivo a lavorare di più (secondo reddito)"
+      },
+      "current": {
+        "de": "Höher",
+        "fr": "Plus forte",
+        "it": "Più forte"
+      },
+      "proposal": {
+        "de": "Tiefer als bei der Individualbesteuerung",
+        "fr": "Plus faible qu’avec l’imposition individuelle",
+        "it": "Più debole che con l’imposizione individuale"
+      },
+      "source": "booklet"
+    }
+  ],
+  "beforeAfter": [
+    {
+      "id": "revenue",
+      "title": {
+        "de": "Geschätzte Entlastung bei der Bundessteuer pro Jahr",
+        "fr": "Allègement estimé de l’impôt fédéral par an",
+        "it": "Sgravio stimato dell’imposta federale all’anno"
+      },
+      "unit": {
+        "de": "Mio. CHF",
+        "fr": "mio CHF",
+        "it": "mio. CHF"
+      },
+      "labels": {
+        "before": {
+          "de": "Ohne Initiative",
+          "fr": "Sans l’initiative",
+          "it": "Senza l’iniziativa"
+        },
+        "after": {
+          "de": "Mit Initiative",
+          "fr": "Avec l’initiative",
+          "it": "Con l’iniziativa"
+        }
+      },
+      "source": "booklet",
+      "items": [
+        {
+          "label": {
+            "de": "Tiefste Schätzung",
+            "fr": "Estimation la plus basse",
+            "it": "Stima più bassa"
+          },
+          "before": 700,
+          "after": 680
+        },
+        {
+          "label": {
+            "de": "Höchste Schätzung",
+            "fr": "Estimation la plus haute",
+            "it": "Stima più alta"
+          },
+          "before": 700,
+          "after": 3000
+        }
+      ]
+    }
+  ],
+  "impact": {
+    "columns": [
+      {
+        "de": "Entlastung rund 680 Mio.",
+        "fr": "Allègement d’environ 680 mio",
+        "it": "Sgravio di circa 680 mio."
+      },
+      {
+        "de": "Entlastung rund 1.4 Mrd.",
+        "fr": "Allègement d’environ 1,4 mia",
+        "it": "Sgravio di circa 1.4 mia."
+      }
+    ],
+    "source": "booklet",
+    "rows": [
+      {
+        "group": {
+          "de": "Ehepaare mit zwei höheren, ähnlichen Einkommen",
+          "fr": "Couples mariés avec deux revenus élevés et proches",
+          "it": "Coniugi con due redditi elevati e simili"
+        },
+        "cells": [
+          {
+            "de": "Zahlen weniger",
+            "fr": "Paient moins",
+            "it": "Pagano meno"
+          },
+          {
+            "de": "Zahlen weniger",
+            "fr": "Paient moins",
+            "it": "Pagano meno"
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Ehepaare mit sehr ungleichen Einkommen",
+          "fr": "Couples mariés avec des revenus très inégaux",
+          "it": "Coniugi con redditi molto diversi"
+        },
+        "cells": [
+          {
+            "de": "Zahlen mehr",
+            "fr": "Paient plus",
+            "it": "Pagano di più"
+          },
+          {
+            "de": "Zahlen weniger",
+            "fr": "Paient moins",
+            "it": "Pagano meno"
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Unverheiratete ohne Kinder",
+          "fr": "Personnes non mariées sans enfants",
+          "it": "Persone non sposate senza figli"
+        },
+        "cells": [
+          {
+            "de": "Keine Änderung",
+            "fr": "Pas de changement",
+            "it": "Nessun cambiamento"
+          },
+          {
+            "de": "Keine Änderung",
+            "fr": "Pas de changement",
+            "it": "Nessun cambiamento"
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Unverheiratete mit Kindern",
+          "fr": "Personnes non mariées avec enfants",
+          "it": "Persone non sposate con figli"
+        },
+        "cells": [
+          {
+            "de": "Zahlen mehr",
+            "fr": "Paient plus",
+            "it": "Pagano di più"
+          },
+          {
+            "de": "Dazu keine Angabe",
+            "fr": "Pas d’indication",
+            "it": "Nessuna indicazione"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2004-05-16",
+      "kind": "vote",
+      "title": {
+        "de": "Steuerpaket zur Ehe- und Familienbesteuerung u. a.",
+        "fr": "Train de mesures fiscales (couples, familles, etc.)",
+        "it": "Pacchetto fiscale (coniugi, famiglie, ecc.)"
+      },
+      "yesPercent": 34.12,
+      "accepted": false,
+      "source": "sv-509"
+    },
+    {
+      "date": "2016-02-28",
+      "kind": "vote",
+      "title": {
+        "de": "Initiative «Für Ehe und Familie – gegen die Heiratsstrafe» (Abstimmung 2019 aufgehoben)",
+        "fr": "Initiative « Pour le couple et la famille » (votation annulée en 2019)",
+        "it": "Iniziativa «Per il matrimonio e la famiglia» (votazione annullata nel 2019)"
+      },
+      "yesPercent": 49.16,
+      "accepted": false,
+      "source": "sv-596"
+    },
+    {
+      "date": "2019-04-10",
+      "kind": "event",
+      "title": {
+        "de": "Das Bundesgericht hebt die Abstimmung von 2016 auf",
+        "fr": "Le Tribunal fédéral annule la votation de 2016",
+        "it": "Il Tribunale federale annulla la votazione del 2016"
+      },
+      "source": "fedlex-annul"
+    },
+    {
+      "date": "2026-03-08",
+      "kind": "vote",
+      "title": {
+        "de": "Das Volk sagt Ja zur Individualbesteuerung",
+        "fr": "Le peuple accepte l’imposition individuelle",
+        "it": "Il popolo approva l’imposizione individuale"
+      },
+      "yesPercent": 54.26,
+      "accepted": true,
+      "source": "sv-685"
+    }
+  ],
+  "sources": [
+    {
+      "id": "booklet",
+      "publisher": {
+        "de": "Schweizerische Bundeskanzlei",
+        "fr": "Chancellerie fédérale suisse",
+        "it": "Cancelleria federale svizzera"
+      },
+      "title": {
+        "de": "Erläuterungen des Bundesrates, Volksabstimmung vom 29. November 2026",
+        "fr": "Explications du Conseil fédéral, votation populaire du 29 novembre 2026",
+        "it": "Spiegazioni del Consiglio federale, votazione popolare del 29 novembre 2026"
+      },
+      "url": {
+        "de": "https://swissvotes.ch/vote/690.00/brochure-de.pdf",
+        "fr": "https://swissvotes.ch/vote/690.00/brochure-fr.pdf",
+        "it": "https://www.admin.ch/dam/it/sd-web/HXhFMFWOaa6u/BAR_Erlaeuterungen_Nov26_IT_v4.pdf"
+      }
+    },
+    {
+      "id": "results",
+      "publisher": {
+        "de": "Bundesamt für Statistik",
+        "fr": "Office fédéral de la statistique",
+        "it": "Ufficio federale di statistica"
+      },
+      "title": {
+        "de": "Abstimmungsresultate vom 29. November 2026 (offene Daten, JSON)",
+        "fr": "Résultats de la votation du 29 novembre 2026 (données ouvertes, JSON)",
+        "it": "Risultati della votazione del 29 novembre 2026 (dati aperti, JSON)"
+      },
+      "url": "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20261129-eidgAbstimmung.json"
+    },
+    {
+      "id": "sv-509",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 16. Mai 2004",
+        "fr": "Votation du 16 mai 2004",
+        "it": "Votazione del 16 maggio 2004"
+      },
+      "url": "https://swissvotes.ch/vote/509.00"
+    },
+    {
+      "id": "sv-596",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 28. Februar 2016",
+        "fr": "Votation du 28 février 2016",
+        "it": "Votazione del 28 febbraio 2016"
+      },
+      "url": "https://swissvotes.ch/vote/596.00"
+    },
+    {
+      "id": "fedlex-annul",
+      "publisher": "Fedlex",
+      "title": {
+        "de": "Bundesblatt 2019: Aufhebung der Erwahrung zur Abstimmung von 2016",
+        "fr": "Feuille fédérale 2019 : suites de l’annulation de la votation de 2016",
+        "it": "Foglio federale 2019: seguito dell’annullamento della votazione del 2016"
+      },
+      "url": "https://fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2019/1605/de/pdf-a/fedlex-data-admin-ch-eli-fga-2019-1605-de-pdf-a.pdf"
+    },
+    {
+      "id": "sv-685",
+      "publisher": "Swissvotes",
+      "title": {
+        "de": "Abstimmung vom 8. März 2026",
+        "fr": "Votation du 8 mars 2026",
+        "it": "Votazione dell’8 marzo 2026"
+      },
+      "url": "https://swissvotes.ch/vote/685.00"
+    }
+  ]
+}

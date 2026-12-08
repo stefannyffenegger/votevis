@@ -17,6 +17,7 @@ const current = {
   accepted: vote.result?.accepted,
   source: vote.result?.source,
   isThis: true,
+  precision: undefined,
 };
 const entries = [...vote.timeline.map((e) => ({ ...e, isThis: false })), current].sort(
   (a, b) => a.date.getTime() - b.date.getTime(),
@@ -29,7 +30,7 @@ const pct = (v: number) => `${formatNumber(v, lang, { maximumFractionDigits: 2 }
     {entries.map((e) => (
       <li class:list={[{ 'is-this': e.isThis, 'is-vote': e.kind === 'vote' }]}>
         <p class="meta">
-          <time datetime={e.date.toISOString().slice(0, 10)}>{formatDate(e.date, lang)}</time>
+          <time datetime={e.date.toISOString().slice(0, e.precision === 'month' ? 7 : 10)}>{formatDate(e.date, lang, e.precision)}</time>
           · {e.isThis ? t('thisVote') : t(`kind_${e.kind}`)}
         </p>
         <p class="title">{e.title[lang]}{e.source && <Cite id={e.source} sources={vote.sources} lang={lang} />}</p>

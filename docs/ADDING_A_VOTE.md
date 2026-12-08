@@ -15,17 +15,17 @@ Every `"source"` is the `id` of an entry in `"sources"`. Delete the optional par
 
 | Field | Shown as | Notes |
 |---|---|---|
-| `date`, `type`, `topic` | page header | `type`: `initiative`, `referendum_mandatory`, `referendum_optional`, `counter_proposal`. `topic`: `social`, `tax`, `environment`, `health`, `transport`, `institutions`, `other` |
+| `date`, `type`, `topic` | page header | `type`: `initiative`, `referendum_mandatory`, `referendum_optional`, `counter_proposal`. `topic`: `social`, `tax`, `environment`, `health`, `transport`, `security`, `institutions`, `other` |
 | `title`, `shortTitle` | official title, page heading | |
 | `status` | list grouping and column headings | `upcoming` → "Heute / Neu". `past` → "Damals / Mit der Vorlage". Change it after the vote |
-| `result` | small note at the end | only for `past`: `yesPercent`, `cantonsYes`, `accepted`, `source` |
+| `result` | small note at the end | only for `past`: `yesPercent`, `accepted`, `source`; `cantonsYes` only if the cantons' majority counts; `provisional: true` until validated |
 | `keyFacts` | big numbers | at most 5. `value` is a string, or per language when the format differs |
-| `sideBySide` | current law next to proposal | one entry per aspect |
-| `beforeAfter` | bar charts | the first one gets the before/after switch. All items of a chart share one `unit` |
+| `sideBySide` | current law next to proposal | one entry per aspect. `columnLabels` overrides the column headings |
+| `beforeAfter` | bar charts | the first one gets the before/after switch. All items of a chart share one `unit` (string or per language). `labels` renames "before"/"after", e.g. to "without/with the increase". Keep item labels under about 40 characters |
 | `impact` | "who is affected" table | each row needs one cell per column |
 | `trends` | line charts | `series` (solid), `projection` (if accepted), `baseline` (if rejected). Scenarios start after the last `series` year. Use `seriesLabel` if the solid line is not measured data, and `note` for assumptions |
-| `timeline` | earlier and later votes, laws, events | the vote itself is added automatically |
-| `sources` | numbered list | `id`, `publisher`, `title`, `url` |
+| `timeline` | earlier and later votes, laws, events | the vote itself is added automatically. Use `"precision": "month"` if the day is unknown |
+| `sources` | numbered list | `id`, `publisher`, `title`, `url`. Each of the last three can be per language, e.g. to link each language's booklet |
 
 ## 3. Write `de.md`, `fr.md`, `it.md`
 

@@ -51,7 +51,7 @@ const t = useTranslations(lang);
         <h2 id="ba-h">{t('beforeAfter')}</h2>
         {data.beforeAfter.map((chart, i) =>
           i === 0 ? (
-            <BeforeAfterSlider lang={lang}>
+            <BeforeAfterSlider lang={lang} labels={chart.labels}>
               <BeforeAfterBars chart={chart} sources={data.sources} lang={lang} switchable />
             </BeforeAfterSlider>
           ) : (
@@ -84,8 +84,8 @@ const t = useTranslations(lang);
       <p class="muted">
         <strong>{t('result')}:</strong>
         {data.result.accepted ? t('accepted') : t('rejected')},
-        {t('yesShare')} {formatNumber(data.result.yesPercent, lang)} %,
-        {data.result.cantonsYes} {t('cantonsYes')}<Cite id={data.result.source} sources={data.sources} lang={lang} />
+        {t('yesShare')} {formatNumber(data.result.yesPercent, lang)} %{data.result.cantonsYes !== undefined &&
+          `, ${formatNumber(data.result.cantonsYes, lang)} ${t('cantonsYes')}`}{data.result.provisional && ` (${t('provisional')})`}<Cite id={data.result.source} sources={data.sources} lang={lang} />
       </p>
     )}
   </article>

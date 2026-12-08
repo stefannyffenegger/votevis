@@ -1,7 +1,7 @@
 ---
 import type { Vote } from '../lib/votes';
 import { useTranslations } from '../i18n/ui';
-import type { Locale } from '../i18n/utils';
+import { localize, type Locale } from '../i18n/utils';
 
 interface Props { sources: Vote['data']['sources']; lang: Locale }
 const { sources, lang } = Astro.props;
@@ -11,7 +11,7 @@ const t = useTranslations(lang);
   <h2 id="sources-h">{t('sources')}</h2>
   <ol class="sources">
     {sources.map((s) => (
-      <li id={`src-${s.id}`}><a href={s.url}>{s.title}</a> <span class="muted">· {s.publisher}</span></li>
+      <li id={`src-${s.id}`}><a href={localize(s.url, lang)}>{localize(s.title, lang)}</a> <span class="muted">· {localize(s.publisher, lang)}</span></li>
     ))}
   </ol>
 </section>

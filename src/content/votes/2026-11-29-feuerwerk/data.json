@@ -1,0 +1,283 @@
+{
+  "date": "2026-11-29",
+  "type": "initiative",
+  "topic": "environment",
+  "status": "past",
+  "title": {
+    "de": "Volksinitiative «Für eine Einschränkung von Feuerwerk»",
+    "fr": "Initiative populaire « Pour une limitation des feux d’artifice »",
+    "it": "Iniziativa popolare «Per una limitazione dei fuochi d’artificio»"
+  },
+  "shortTitle": {
+    "de": "Feuerwerksinitiative",
+    "fr": "Initiative sur les feux d’artifice",
+    "it": "Iniziativa sui fuochi d’artificio"
+  },
+  "result": {
+    "yesPercent": 59.76,
+    "accepted": true,
+    "provisional": true,
+    "source": "results",
+    "cantonsYes": 23
+  },
+  "keyFacts": [
+    {
+      "value": {
+        "de": "1443 t",
+        "fr": "1443 t",
+        "it": "1443 t"
+      },
+      "label": {
+        "de": "Feuerwerk wurden 2025 in der Schweiz verbraucht",
+        "fr": "de pièces d’artifice utilisées en Suisse en 2025",
+        "it": "di fuochi d’artificio consumati in Svizzera nel 2025"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "800–1900 t",
+        "fr": "800–1900 t",
+        "it": "800–1900 t"
+      },
+      "label": {
+        "de": "Schwankung in den letzten zehn Jahren, ohne klaren Trend",
+        "fr": "fourchette des dix dernières années, sans tendance nette",
+        "it": "forchetta degli ultimi dieci anni, senza una tendenza chiara"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "2–3 %",
+        "fr": "2–3 %",
+        "it": "2–3 %"
+      },
+      "label": {
+        "de": "der jährlichen Feinstaubemissionen stammen von Feuerwerk",
+        "fr": "des émissions annuelles de poussières fines proviennent des feux d’artifice",
+        "it": "delle emissioni annue di polveri fini provengono dai fuochi d’artificio"
+      },
+      "source": "booklet"
+    },
+    {
+      "value": {
+        "de": "2 Jahre",
+        "fr": "2 ans",
+        "it": "2 anni"
+      },
+      "label": {
+        "de": "Zeit, um das Verbot im Detail zu regeln",
+        "fr": "pour régler les détails de l’interdiction",
+        "it": "per disciplinare i dettagli del divieto"
+      },
+      "source": "booklet"
+    }
+  ],
+  "sideBySide": [
+    {
+      "aspect": {
+        "de": "Feuerwerk, das Lärm erzeugt",
+        "fr": "Pièces d’artifice qui causent du bruit",
+        "it": "Fuochi d’artificio rumorosi"
+      },
+      "current": {
+        "de": "Mit Einschränkungen erlaubt (Altersgrenzen, Bewilligungen, Einfuhrregeln)",
+        "fr": "Autorisées avec des restrictions (âge minimal, autorisations, règles d’importation)",
+        "it": "Ammessi con restrizioni (limiti d’età, autorizzazioni, regole d’importazione)"
+      },
+      "proposal": {
+        "de": "Verkauf und Verwendung landesweit grundsätzlich verboten",
+        "fr": "Vente et utilisation en principe interdites dans toute la Suisse",
+        "it": "Vendita e uso in linea di principio vietati in tutta la Svizzera"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Lärmarmes Feuerwerk (z. B. Vulkane, bengalische Feuer)",
+        "fr": "Pièces peu bruyantes (p. ex. volcans, feux de Bengale)",
+        "it": "Fuochi poco rumorosi (p. es. vulcani, bengala)"
+      },
+      "current": {
+        "de": "Erlaubt",
+        "fr": "Autorisées",
+        "it": "Ammessi"
+      },
+      "proposal": {
+        "de": "Soll erlaubt bleiben",
+        "fr": "Doivent rester autorisées",
+        "it": "Dovrebbero restare ammessi"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Private am 1. August und an Silvester",
+        "fr": "Particuliers le 1er août et à Nouvel An",
+        "it": "Privati il 1° agosto e a Capodanno"
+      },
+      "current": {
+        "de": "Möglich, wo Kanton oder Gemeinde es nicht verbieten",
+        "fr": "Possible là où le canton ou la commune ne l’interdit pas",
+        "it": "Possibile dove il Cantone o il Comune non lo vieta"
+      },
+      "proposal": {
+        "de": "Kein lärmerzeugendes Feuerwerk",
+        "fr": "Pas de pièces d’artifice bruyantes",
+        "it": "Nessun fuoco d’artificio rumoroso"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Grosse Anlässe",
+        "fr": "Grands événements",
+        "it": "Grandi eventi"
+      },
+      "current": {
+        "de": "Nach den geltenden Regeln",
+        "fr": "Selon les règles en vigueur",
+        "it": "Secondo le regole in vigore"
+      },
+      "proposal": {
+        "de": "Kantone können Ausnahmen für Anlässe von überregionaler Bedeutung bewilligen",
+        "fr": "Les cantons peuvent autoriser des exceptions pour les événements d’importance suprarégionale",
+        "it": "I Cantoni possono autorizzare eccezioni per eventi d’importanza sovraregionale"
+      },
+      "source": "booklet"
+    },
+    {
+      "aspect": {
+        "de": "Wer regelt?",
+        "fr": "Qui fixe les règles ?",
+        "it": "Chi stabilisce le regole?"
+      },
+      "current": {
+        "de": "Bund, Kantone und Gemeinden; Kantone und Gemeinden können weiter einschränken",
+        "fr": "Confédération, cantons et communes ; ces derniers peuvent restreindre davantage",
+        "it": "Confederazione, Cantoni e Comuni; questi ultimi possono limitare ulteriormente"
+      },
+      "proposal": {
+        "de": "Ein landesweites Verbot in der Bundesverfassung",
+        "fr": "Une interdiction nationale inscrite dans la Constitution",
+        "it": "Un divieto nazionale sancito nella Costituzione"
+      },
+      "source": "booklet"
+    }
+  ],
+  "impact": {
+    "columns": [
+      {
+        "de": "Mögliche Folge",
+        "fr": "Conséquence possible",
+        "it": "Conseguenza possibile"
+      }
+    ],
+    "source": "booklet",
+    "rows": [
+      {
+        "group": {
+          "de": "Privatpersonen",
+          "fr": "Particuliers",
+          "it": "Privati"
+        },
+        "cells": [
+          {
+            "de": "Dürfen kein lärmerzeugendes Feuerwerk mehr abbrennen.",
+            "fr": "Ne peuvent plus utiliser de pièces d’artifice bruyantes.",
+            "it": "Non possono più accendere fuochi d’artificio rumorosi."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Menschen, Tiere und Umwelt",
+          "fr": "Population, animaux et environnement",
+          "it": "Persone, animali e ambiente"
+        },
+        "cells": [
+          {
+            "de": "Weniger Lärm, Verschmutzung, Verletzungs- und Brandrisiko. Bewilligte öffentliche Feuerwerke belasten weiterhin.",
+            "fr": "Moins de bruit, de pollution, de risques de blessures et d’incendies. Les feux publics autorisés continuent d’avoir des effets.",
+            "it": "Meno rumore, inquinamento, rischi di ferite e incendi. I fuochi pubblici autorizzati continuano ad avere effetti."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Feuerwerksbranche",
+          "fr": "Branche pyrotechnique",
+          "it": "Settore pirotecnico"
+        },
+        "cells": [
+          {
+            "de": "Wirtschaftliche Verluste, vor allem bei Importeuren und Händlern.",
+            "fr": "Pertes économiques, surtout pour les importateurs et les commerçants.",
+            "it": "Perdite economiche, soprattutto per importatori e commercianti."
+          }
+        ]
+      },
+      {
+        "group": {
+          "de": "Bund",
+          "fr": "Confédération",
+          "it": "Confederazione"
+        },
+        "cells": [
+          {
+            "de": "Muss festlegen, welches Feuerwerk als lärmarm gilt.",
+            "fr": "Doit définir quelles pièces sont considérées comme peu bruyantes.",
+            "it": "Deve stabilire quali fuochi sono considerati poco rumorosi."
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2024-10-16",
+      "kind": "event",
+      "title": {
+        "de": "Botschaft des Bundesrates zur Initiative",
+        "fr": "Message du Conseil fédéral sur l’initiative",
+        "it": "Messaggio del Consiglio federale sull’iniziativa"
+      },
+      "source": "booklet"
+    }
+  ],
+  "sources": [
+    {
+      "id": "booklet",
+      "publisher": {
+        "de": "Schweizerische Bundeskanzlei",
+        "fr": "Chancellerie fédérale suisse",
+        "it": "Cancelleria federale svizzera"
+      },
+      "title": {
+        "de": "Erläuterungen des Bundesrates, Volksabstimmung vom 29. November 2026",
+        "fr": "Explications du Conseil fédéral, votation populaire du 29 novembre 2026",
+        "it": "Spiegazioni del Consiglio federale, votazione popolare del 29 novembre 2026"
+      },
+      "url": {
+        "de": "https://swissvotes.ch/vote/690.00/brochure-de.pdf",
+        "fr": "https://swissvotes.ch/vote/690.00/brochure-fr.pdf",
+        "it": "https://www.admin.ch/dam/it/sd-web/HXhFMFWOaa6u/BAR_Erlaeuterungen_Nov26_IT_v4.pdf"
+      }
+    },
+    {
+      "id": "results",
+      "publisher": {
+        "de": "Bundesamt für Statistik",
+        "fr": "Office fédéral de la statistique",
+        "it": "Ufficio federale di statistica"
+      },
+      "title": {
+        "de": "Abstimmungsresultate vom 29. November 2026 (offene Daten, JSON)",
+        "fr": "Résultats de la votation du 29 novembre 2026 (données ouvertes, JSON)",
+        "it": "Risultati della votazione del 29 novembre 2026 (dati aperti, JSON)"
+      },
+      "url": "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20261129-eidgAbstimmung.json"
+    }
+  ]
+}

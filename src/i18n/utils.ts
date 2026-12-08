@@ -21,8 +21,14 @@ export function isLocale(value: string | undefined): value is Locale {
 
 export const langPaths = () => locales.map((lang) => ({ params: { lang } }));
 
-export function formatDate(date: Date, locale: Locale): string {
-  return new Intl.DateTimeFormat(`${locale}-CH`, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
+/** Picks the language from a value that is either shared or given per language. */
+export function localize(value: string | L10n, locale: Locale): string {
+  return typeof value === 'string' ? value : value[locale];
+}
+
+export function formatDate(date: Date, locale: Locale, precision?: 'month'): string {
+  const day = precision === 'month' ? undefined : 'numeric';
+  return new Intl.DateTimeFormat(`${locale}-CH`, { day, month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
 }
 
 export function formatNumber(value: number, locale: Locale, options?: Intl.NumberFormatOptions): string {

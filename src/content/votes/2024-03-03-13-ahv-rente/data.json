@@ -610,7 +610,8 @@
         "fr": "Premier versement de la 13e rente AVS début décembre",
         "it": "Primo versamento della 13esima AVS a inizio dicembre"
       },
-      "source": "bsv-impl"
+      "source": "bsv-impl",
+      "precision": "month"
     }
   ],
   "sources": [

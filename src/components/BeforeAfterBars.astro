@@ -6,7 +6,7 @@ import Cite from './Cite.astro';
 import { barPath } from '../lib/chart';
 import type { Vote } from '../lib/votes';
 import { useTranslations } from '../i18n/ui';
-import { formatNumber, type Locale } from '../i18n/utils';
+import { formatNumber, localize, type Locale } from '../i18n/utils';
 
 interface Props {
   chart: Vote['data']['beforeAfter'][number];
@@ -32,16 +32,21 @@ const itemHeight = LABEL + bars + SPACING;
 const height = chart.items.length * itemHeight;
 
 const x = scaleLinear().domain([0, max(chart.items.flatMap((i) => [i.before, i.after]))!]).range([0, WIDTH - VALUE_SPACE]);
+const unit = localize(chart.unit, lang);
+const labels = {
+  before: chart.labels?.before[lang] ?? t('before'),
+  after: chart.labels?.after[lang] ?? t('after'),
+};
 const fmt = (v: number) => formatNumber(v, lang, { maximumFractionDigits: 2 });
-const value = (v: number) => (chart.unit === '%' ? `${fmt(v)} %` : fmt(v));
+const value = (v: number) => (unit === '%' ? `${fmt(v)} %` : fmt(v));
 const titleId = `ba-${chart.id}`;
 ---
 <figure>
   <figcaption>
-    <h3 id={titleId}>{chart.title[lang]} <span class="unit">({chart.unit})</span><Cite id={chart.source} sources={sources} lang={lang} /></h3>
+    <h3 id={titleId}>{chart.title[lang]} <span class="unit">({unit})</span><Cite id={chart.source} sources={sources} lang={lang} /></h3>
     <ul class="legend">
-      <li><span class="swatch before"></span>{t('before')}</li>
-      <li><span class="swatch after"></span>{t('after')}</li>
+      <li><span class="swatch before"></span>{labels.before}</li>
+      <li><span class="swatch after"></span>{labels.after}</li>
     </ul>
   </figcaption>
   <svg viewBox={`0 0 ${WIDTH} ${height}`} role="img" aria-labelledby={titleId}>
@@ -58,7 +63,7 @@ const titleId = `ba-${chart.id}`;
           {rows.map((row) => (
             <g class={`state-${row.state}`}>
               <path class={`bar ${row.state}`} d={barPath(0, row.y, x(row.v), BAR)}>
-                <title>{`${item.label[lang]}, ${row.state === 'before' ? t('before') : t('after')}: ${value(row.v)}`}</title>
+                <title>{`${item.label[lang]}, ${row.state === 'before' ? labels.before : labels.after}: ${value(row.v)}`}</title>
               </path>
               <text class="value" x={x(row.v) + 10} y={row.y + BAR / 2} dominant-baseline="central">{value(row.v)}</text>
             </g>
@@ -72,7 +77,7 @@ const titleId = `ba-${chart.id}`;
   <ChartTable
     lang={lang}
     caption={chart.title[lang]}
-    head={['', t('before'), t('after')]}
+    head={['', labels.before, labels.after]}
     rows={chart.items.map((i) => [i.label[lang], value(i.before), value(i.after)])}
   />
 </figure>
